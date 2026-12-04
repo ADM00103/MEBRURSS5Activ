@@ -5,28 +5,658 @@
     <link>https://vk.ru/mebru</link>
     <description>Aggregated RSS feed</description>
     <language>ru</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:10:38 +0300</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:29:16 +0300</lastBuildDate>
 
     <item>
-        <title>По миру распространяется троян TZRat, который крадёт пароли и шпионит за владельцами Android-смартфонов</title>
-        <link>https://3dnews.ru/1152113/po-miru-rasprostranyaetsya-troyan-tzrat-kotoriy-kradyot-paroli-i-shpionit-za-vladeltsami-androidsmartfonov</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152113/po-miru-rasprostranyaetsya-troyan-tzrat-kotoriy-kradyot-paroli-i-shpionit-za-vladeltsami-androidsmartfonov</guid>
-        <pubDate>Thu, 03 Dec 2026 01:00:00 +0300</pubDate>
-        <description><![CDATA[Исследователи кибербезопасности ESET обнаружили новый троян TZRat для Android, который способен перехватывать пароли, записывать действия пользователей и передавать изображение экрана смартфона на удалённый сервер. Троян получает практически полный контроль над заражённым устройством.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+        <title>Бигтехи и целые страны обеспекоились срочным переходом на постквантовую криптографию</title>
+        <link>https://servernews.ru/1152176/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152176/</guid>
+        <pubDate>Fri, 04 Dec 2026 02:22:00 +0300</pubDate>
+        <description><![CDATA[Восемь крупных технологических компаний, включая Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выступили с совместным заявлением, в котором выразили поддержку призыву правительства США ускорить переход на алгоритмы, предусмотренные стандартами постквантовой криптографии (PQC) Национального института стандартов и технологий (NIST). Генеральный директор Tesla и SpaceX Илон Маск (Elon Musk) сообщил, что из-за участия в совещаниях пропустил запрос о включении SpaceX в число компаний, подписавших заявление. <br />#software #криптография #информационнаябезопасность #квантовоешифрование #nist #гиперскейлер #стандарты #великобритания #сша #польша #германия<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Свой собственный Claude: AWS предложила предприятиям частное облако с полноценным ИИ Anthropic</title>
-        <link>https://servernews.ru/1152112/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152112/</guid>
-        <pubDate>Thu, 03 Dec 2026 00:29:00 +0300</pubDate>
-        <description><![CDATA[AWS и Anthropic объявили о расширении сотрудничества с целью предоставления возможности клиентам использовать Claude в среде AWS в своём периметре безопасности. Благодаря выделенной, полностью управляемой инфраструктуре AWS AI Factories модели Claude теперь можно развернуть локально посредством Amazon Bedrock: выполнение инференса происходит непосредственно в ЦОД самого клиента. <br />#aws #anthropic #ии #software #частноеоблако #конфиденциальность #облако #информационнаябезопасность<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+        <title>Cloudflare сдвинула полный переход на постквантовое шифрование трафика на 2027 год</title>
+        <link>https://3dnews.ru/1152175/cloudflare-sdvinula-polniy-perehod-na-postkvantovoe-shifrovanie-trafika-na-2027-god</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152175/cloudflare-sdvinula-polniy-perehod-na-postkvantovoe-shifrovanie-trafika-na-2027-god</guid>
+        <pubDate>Fri, 04 Dec 2026 01:21:00 +0300</pubDate>
+        <description><![CDATA[Компания Cloudflare объявила о запуске инициативы Project Quantum Leap (&laquo;Проект Квантовый скачок&raquo;), в рамках которой вся её инфраструктура и продукты будут полностью переведены на постквантовую криптографию в 2027 году. Изначально завершить этот процесс планировалось к 2029 году, но компания решила ускорить график на два года.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Разработчики игр получили новый способ экономить место на SSD — Microsoft выпустила DirectStorage 1.4 со сжатием текстур до 50 %</title>
-        <link>https://3dnews.ru/1152111/razrabotchiki-igr-poluchili-noviy-sposob-ekonomit-mesto-na-ssd-microsoft-vipustila-directstorage-14-so-sgatiem-tekstur-do-50-</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152111/razrabotchiki-igr-poluchili-noviy-sposob-ekonomit-mesto-na-ssd-microsoft-vipustila-directstorage-14-so-sgatiem-tekstur-do-50-</guid>
-        <pubDate>Thu, 03 Dec 2026 00:02:00 +0300</pubDate>
-        <description><![CDATA[Microsoft выпустила обновление игрового API DirectStorage 1.4, добавив новый формат сжатия Zstandard (Zstd) и инструмент предварительной обработки игровых текстур. Их совместное использование позволит сократить размер сжатых текстур до 50%, а разработчикам уменьшить объем игровых установок, что особенно актуально на фоне подорожания SSD.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+        <title>Google сделала редактор для вайб-геймдева — Pillowfort позволяет собирать 2D- и 3D-игры по текстовым описаниям или эскизам</title>
+        <link>https://3dnews.ru/1152174/google-sdelala-redaktor-dlya-vaybgeymdeva-pillowfort-pozvolyaet-sobirat-2d-i-3digri-po-tekstovim-opisaniyam-ili-eskizam</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152174/google-sdelala-redaktor-dlya-vaybgeymdeva-pillowfort-pozvolyaet-sobirat-2d-i-3digri-po-tekstovim-opisaniyam-ili-eskizam</guid>
+        <pubDate>Fri, 04 Dec 2026 01:14:00 +0300</pubDate>
+        <description><![CDATA[Компания Google представила Pillowfort &mdash; экспериментальную онлайн-платформу от Google Labs, созданную для совместной работы разработчиков и искусственного интеллекта над видеоиграми. Платформа работает на базе семейства моделей Gemini 4 и берёт на себя рутинную настройку, генерацию кода и игровых ассетов, оставляя автору полный контроль над механиками, темпом и визуальным стилем.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Видеокарты стали слишком дорогими для геймеров: поставки дискретной графики упали, несмотря на подскочившие продажи настольных ПК</title>
+        <link>https://3dnews.ru/1152172</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152172</guid>
+        <pubDate>Fri, 04 Dec 2026 01:09:00 +0300</pubDate>
+        <description><![CDATA[По данным аналитической компании Jon Peddie Research (JPR), в третьем квартале 2026 года мировые поставки дискретных видеокарт для настольных ПК (Add-in Boards, AIB) за квартал сократились на 9,9 % и на 6,6 % в годовом отношении, составив 11,22 млн единиц. Это стало заметным отклонением от сезонной динамики: перед началом очередного учебного сезона продажи обычно шли намного живее. Источник изображения: ИИ-генерация ChatGPT/3DNews<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Видеокарты стали слишком дорогими для геймеров: поставки дискретной графики упали, несмотря на подскочившие продажи настольных ПК</title>
+        <link>https://3dnews.ru/1152172</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152172</guid>
+        <pubDate>Fri, 04 Dec 2026 01:09:00 +0300</pubDate>
+        <description><![CDATA[По данным аналитической компании Jon Peddie Research (JPR), в третьем квартале 2026 года мировые поставки дискретных видеокарт для настольных ПК (Add-in Boards, AIB) за квартал сократились на 9,9 % и на 6,6 % в годовом отношении, составив 11,22 млн единиц. Это стало заметным отклонением от сезонной динамики: перед началом очередного учебного сезона продажи обычно шли намного живее. Источник изображения: ИИ-генерация ChatGPT/3DNews<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Приватность покинула чат: новые ИИ-помощники в Apple Watch незаметно записывают разговоры окружающих</title>
+        <link>https://3dnews.ru/1152171/privatnost-pokinula-chat-novie-iipomoshchniki-v-apple-watch-nezametno-zapisivayut-razgovori-okrugayushchih</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152171/privatnost-pokinula-chat-novie-iipomoshchniki-v-apple-watch-nezametno-zapisivayut-razgovori-okrugayushchih</guid>
+        <pubDate>Fri, 04 Dec 2026 01:01:00 +0300</pubDate>
+        <description><![CDATA[Изучение грядущих ИИ-функций Siri Recap и Live Rewind для Apple Watch вызвало у журналистов и первых тестировщиков серьёзные вопросы в части конфиденциальности. Как выяснилось, после выхода обновления умные часы смогут незаметно записывать разговоры окружающих, которые даже не обращались к владельцу устройства, и превращать их в текстовые сводки.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Уже более 70 игр для ПК научились обходиться без компиляции шейдеров во время запуска благодаря Microsoft</title>
+        <link>https://3dnews.ru/1152169/uge-bolee-70-igr-dlya-pk-nauchilis-obhoditsya-bez-kompilyatsii-sheyderov-vo-vremya-zapuska-blagodarya-microsoft</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152169/uge-bolee-70-igr-dlya-pk-nauchilis-obhoditsya-bez-kompilyatsii-sheyderov-vo-vremya-zapuska-blagodarya-microsoft</guid>
+        <pubDate>Fri, 04 Dec 2026 00:01:00 +0300</pubDate>
+        <description><![CDATA[Технология Advanced Shader Delivery (ASD) от Microsoft в настоящее время поддерживается в более 70 играх для ПК. В ноябре компания опубликовала список из 74 совместимых проектов, включая несколько недавно вышедших игр. Вчера Microsoft вновь упомянула эту технологию в рамках своего расширенного обновления для разработчиков экосистемы Xbox.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Уже более 70 игр для ПК научились обходиться без компиляции шейдеров во время запуска благодаря Microsoft</title>
+        <link>https://3dnews.ru/1152169/uge-bolee-70-igr-dlya-pk-nauchilis-obhoditsya-bez-kompilyatsii-sheyderov-vo-vremya-zapuska-blagodarya-microsoft</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152169/uge-bolee-70-igr-dlya-pk-nauchilis-obhoditsya-bez-kompilyatsii-sheyderov-vo-vremya-zapuska-blagodarya-microsoft</guid>
+        <pubDate>Fri, 04 Dec 2026 00:01:00 +0300</pubDate>
+        <description><![CDATA[Технология Advanced Shader Delivery (ASD) от Microsoft в настоящее время поддерживается в более 70 играх для ПК. В ноябре компания опубликовала список из 74 совместимых проектов, включая несколько недавно вышедших игр. Вчера Microsoft вновь упомянула эту технологию в рамках своего расширенного обновления для разработчиков экосистемы Xbox.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>SiPearl и Axelera AI представили первый суверенный европейский ИИ-сервер</title>
+        <link>https://servernews.ru/1152147/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152147/</guid>
+        <pubDate>Thu, 03 Dec 2026 23:22:00 +0300</pubDate>
+        <description><![CDATA[SiPearl, французский разработчик CPU, ориентированных на обеспечение суверенитета в области HPC, ИИ и ЦОД, а также нидерландский разработчик ИИ-ускорителей Axelera AI представили первый в Европе ИИ-сервер, сообщается в опубликованном SiPearl пресс-релизе. <br />#hardware #сервер #ии #инференс #sipearl #axelera #европа #импортозамещение<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>OpenAI хочет развернуть свои ИИ-ускорители Jalapeño в техасском 300-МВт ЦОД SB Energy Freebird</title>
+        <link>https://servernews.ru/1152150/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152150/</guid>
+        <pubDate>Thu, 03 Dec 2026 23:14:00 +0300</pubDate>
+        <description><![CDATA[OpenAI вступила в переговоры с SB Energy (входит в SoftBank) о развёртывании на объекте в Техасе ИИ-ускорителей собственной разработки Jalape&ntilde;o, передаёт Data Centre Dynamics со ссылкой на The Information. Суммарная мощность составит около 300 МВт. <br />#hardware #openai #softbank #цод #jalapeno #ии #stargate<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>DeepSeek готова закрывать доступ к самым мощным ИИ-моделям — безопасность важнее открытости</title>
+        <link>https://3dnews.ru/1152164/deepseek-gotova-zakrivat-dostup-k-samim-moshchnim-otkritim-iimodelyam-bezopasnost-vagnee</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152164/deepseek-gotova-zakrivat-dostup-k-samim-moshchnim-otkritim-iimodelyam-bezopasnost-vagnee</guid>
+        <pubDate>Thu, 03 Dec 2026 22:59:00 +0300</pubDate>
+        <description><![CDATA[Китайская компания DeepSeek в четверг обнародовала условия, при которых она может ограничить публичный доступ к своим наиболее передовым моделям искусственного интеллекта. Решение принято на фоне растущих опасений, что прорывы в области ИИ могут привести к масштабному ущербу, пишет Reuters.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Слухи: разработчик неофициального порта GTA VI для ПК попал под арест, потому что задолжал Anthropic более полумиллиона долларов</title>
+        <link>https://3dnews.ru/1152167/sluhi-razrabotchik-neofitsialnogo-porta-gta-vi-dlya-pk-popal-pod-arest-potomu-chto-zadolgal-anthropic-bolee-polumilliona-dollarov</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152167/sluhi-razrabotchik-neofitsialnogo-porta-gta-vi-dlya-pk-popal-pod-arest-potomu-chto-zadolgal-anthropic-bolee-polumilliona-dollarov</guid>
+        <pubDate>Thu, 03 Dec 2026 22:54:00 +0300</pubDate>
+        <description><![CDATA[Разработчик неофициального порта нашумевшего криминального боевика GTA VI на ПК, по слухам, привлёк внимание полиции, но не из-за нарушения авторских прав Take-Two Interactive (владелец Rockstar Games).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Слухи: разработчик неофициального порта GTA VI для ПК попал под арест, потому что задолжал Anthropic более полумиллиона долларов</title>
+        <link>https://3dnews.ru/1152167/sluhi-razrabotchik-neofitsialnogo-porta-gta-vi-dlya-pk-popal-pod-arest-potomu-chto-zadolgal-anthropic-bolee-polumilliona-dollarov</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152167/sluhi-razrabotchik-neofitsialnogo-porta-gta-vi-dlya-pk-popal-pod-arest-potomu-chto-zadolgal-anthropic-bolee-polumilliona-dollarov</guid>
+        <pubDate>Thu, 03 Dec 2026 22:54:00 +0300</pubDate>
+        <description><![CDATA[Разработчик неофициального порта нашумевшего криминального боевика GTA VI на ПК, по слухам, привлёк внимание полиции, но не из-за нарушения авторских прав Take-Two Interactive (владелец Rockstar Games).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Claude пишет уже 80 % кода для самой Anthropic — и вот почему это пугает создателей нейросети</title>
+        <link>https://3dnews.ru/1152162/claude-pishet-uge-80-koda-dlya-samoy-anthropic-i-vot-pochemu-eto-pugaet-sozdateley-neyroseti</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152162/claude-pishet-uge-80-koda-dlya-samoy-anthropic-i-vot-pochemu-eto-pugaet-sozdateley-neyroseti</guid>
+        <pubDate>Thu, 03 Dec 2026 22:36:00 +0300</pubDate>
+        <description><![CDATA[К концу 2025 года на долю разработанной Anthropic языковой модели Claude приходилось уже около 80 % программного кода внутри самой компании. Также ИИ всё активнее участвует в создании новых поколений моделей, поэтому его создатели уже сейчас предлагают законодательно ограничить скорость подобного самосовершенствования.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Платная аудитория ChatGPT превысила 100 млн — а OpenAI сделала персонального ИИ-агента Dots доступнее</title>
+        <link>https://3dnews.ru/1152160/platnaya-auditoriya-chatgpt-previsila-100-mln-a-openai-sdelala-personalnogo-iiagenta-dots-dostupnee</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152160/platnaya-auditoriya-chatgpt-previsila-100-mln-a-openai-sdelala-personalnogo-iiagenta-dots-dostupnee</guid>
+        <pubDate>Thu, 03 Dec 2026 22:05:00 +0300</pubDate>
+        <description><![CDATA[OpenAI расширила доступ к персональному ИИ-агенту Dots, который теперь входит в подписку ChatGPT Plus стоимостью $20 в месяц. Ранее помощник был доступен преимущественно пользователям более дорогих тарифов. Dots способен самостоятельно выполнять продолжительные задания и работать между сеансами общения с пользователем.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В Китае вышла гигантская ИИ-модель MiniMax M4, которая обходится без Nvidia и умеет создавать игры</title>
+        <link>https://3dnews.ru/1152156</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152156</guid>
+        <pubDate>Thu, 03 Dec 2026 22:01:00 +0300</pubDate>
+        <description><![CDATA[Китайская компания MiniMax представила новую ИИ-модель M4 с 2,74 трлн параметров, рассчитанную на работу с различными ускорителями вычислений, включая Huawei Ascend 950DT. Разработчик утверждает, что благодаря новой архитектуре модель способна работать на китайском оборудовании эффективнее ряда менее крупных ИИ-систем, использующих Nvidia GB300.  Источник изображения: MiniMax<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В Китае вышла гигантская ИИ-модель MiniMax M4, которая обходится без Nvidia и умеет создавать игры</title>
+        <link>https://3dnews.ru/1152156/v-kitae-vishla-gigantskaya-iimodel-minimax-m4-kotoraya-obhoditsya-bez-nvidia-i-umeet-sozdavat-igri</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152156/v-kitae-vishla-gigantskaya-iimodel-minimax-m4-kotoraya-obhoditsya-bez-nvidia-i-umeet-sozdavat-igri</guid>
+        <pubDate>Thu, 03 Dec 2026 22:01:00 +0300</pubDate>
+        <description><![CDATA[Китайская компания MiniMax представила новую ИИ-модель M4 с 2,74 трлн параметров, рассчитанную на работу с различными ускорителями вычислений, включая Huawei Ascend 950DT. Разработчик утверждает, что благодаря новой архитектуре модель способна работать на китайском оборудовании эффективнее ряда менее крупных ИИ-систем, использующих Nvidia GB300.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В Китае вышла гигантская ИИ-модель MiniMax M4, которая обходится без Nvidia и умеет создавать игры</title>
+        <link>https://3dnews.ru/1152156</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152156</guid>
+        <pubDate>Thu, 03 Dec 2026 22:01:00 +0300</pubDate>
+        <description><![CDATA[Китайская компания MiniMax представила новую ИИ-модель M4 с 2,74 трлн параметров, рассчитанную на работу с различными ускорителями вычислений, включая Huawei Ascend 950DT. Разработчик утверждает, что благодаря новой архитектуре модель способна работать на китайском оборудовании эффективнее ряда менее крупных ИИ-систем, использующих Nvidia GB300.  Источник изображения: MiniMax<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>SpaceX готовит невиданный спрос на память: миллиону ИИ-спутников потребуется 480 млн стеков HBM и миллиарды чипов DRAM</title>
+        <link>https://3dnews.ru/1152159</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152159</guid>
+        <pubDate>Thu, 03 Dec 2026 21:50:00 +0300</pubDate>
+        <description><![CDATA[Проект SpaceX по созданию космических дата-центров может вызвать масштабный дополнительный спрос на чипы памяти. По предварительным оценкам, для оснащения миллиона спутников потребуется около 480 млн стеков HBM, а также миллиарды чипов DRAM и огромные объёмы микросхем NAND Flash. Источник изображения: CNBC<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>SpaceX готовит невиданный спрос на память: миллиону ИИ-спутников потребуется 480 млн стеков HBM и миллиарды чипов DRAM</title>
+        <link>https://3dnews.ru/1152159</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152159</guid>
+        <pubDate>Thu, 03 Dec 2026 21:50:00 +0300</pubDate>
+        <description><![CDATA[Проект SpaceX по созданию космических дата-центров может вызвать масштабный дополнительный спрос на чипы памяти. По предварительным оценкам, для оснащения миллиона спутников потребуется около 480 млн стеков HBM, а также миллиарды чипов DRAM и огромные объёмы микросхем NAND Flash. Источник изображения: CNBC<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>EA представила первый трейлер Marvel&apos;s Iron Man и наметила релиз на 2027 год</title>
+        <link>https://mmo13.ru/news/post-37022</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37022</guid>
+        <pubDate>Thu, 03 Dec 2026 21:07:36 +0300</pubDate>
+        <description><![CDATA[Electronic Arts и студия Motive Studio официально представила приключенческий экшен Marvel's Iron Man и опубликовав первый трейлер.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>OpenAI и Anthropic пресекли дистилляцию своих моделей — теперь китайцы набросились на Google Gemini</title>
+        <link>https://3dnews.ru/1152155/openai-i-anthropic-presekli-distillyatsiyu-svoih-modeley-teper-kitaytsi-nabrosilis-na-google</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152155/openai-i-anthropic-presekli-distillyatsiyu-svoih-modeley-teper-kitaytsi-nabrosilis-na-google</guid>
+        <pubDate>Thu, 03 Dec 2026 20:46:00 +0300</pubDate>
+        <description><![CDATA[Китайские разработчики ИИ начали использовать новые модели Google Gemini 4 Carbon и Neon для дистилляции, поскольку Anthropic и OpenAI усилили защиту собственных нейросетей от подобной практики. Google уже выявила подозрительную активность и приступила к блокировке соответствующих учётных записей, сообщает Lianhe Zaobao.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Джарвис, добавь это в мой список желаемого»: первый трейлер амбициозного боевика Marvel&apos;s Iron Man взбудоражил фанатов</title>
+        <link>https://3dnews.ru/1152158/dgarvis-dobav-eto-v-moy-spisok-gelaemogo-perviy-treyler-ambitsioznogo-boevika-marvels-iron-man-vzbudoragil-fanatov</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152158/dgarvis-dobav-eto-v-moy-spisok-gelaemogo-perviy-treyler-ambitsioznogo-boevika-marvels-iron-man-vzbudoragil-fanatov</guid>
+        <pubDate>Thu, 03 Dec 2026 20:45:00 +0300</pubDate>
+        <description><![CDATA[Вслед за августовской утечкой издатель Electronic Arts и разработчики из Motive Studios (ремейк Dead Space) представили официальный трейлер амбициозного супергеройского боевика Marvel's Iron Man.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Джарвис, добавь это в мой список желаемого»: первый трейлер амбициозного боевика Marvel&apos;s Iron Man взбудоражил фанатов</title>
+        <link>https://3dnews.ru/1152158/dgarvis-dobav-eto-v-moy-spisok-gelaemogo-perviy-treyler-ambitsioznogo-boevika-marvels-iron-man-vzbudoragil-fanatov</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152158/dgarvis-dobav-eto-v-moy-spisok-gelaemogo-perviy-treyler-ambitsioznogo-boevika-marvels-iron-man-vzbudoragil-fanatov</guid>
+        <pubDate>Thu, 03 Dec 2026 20:45:00 +0300</pubDate>
+        <description><![CDATA[Вслед за августовской утечкой издатель Electronic Arts и разработчики из Motive Studios (ремейк Dead Space) представили официальный трейлер амбициозного супергеройского боевика Marvel's Iron Man.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Рогалик по мотивам китайских мифов Dinghai: The Ocean Pillar вышел на ПК</title>
+        <link>https://mmo13.ru/news/post-37021</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37021</guid>
+        <pubDate>Thu, 03 Dec 2026 20:36:30 +0300</pubDate>
+        <description><![CDATA[Студия Justdan выпустили ролевой экшен с элементами рогалика Dinghai: The Ocean Pillar. Игра доступна на PC в сервисе Steam за 1035 рублей с учетом стартовой скидки в размере 10%. Поддержка русского языка отсутствует.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Хакеры заявили о взломе Foxconn. В компании подтвердили факт кибератаки</title>
+        <link>https://xakep.ru/2026/12/03/foxconn-whitearmor/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/foxconn-whitearmor/</guid>
+        <pubDate>Thu, 03 Dec 2026 20:30:57 +0300</pubDate>
+        <description><![CDATA[Хак-группа WhiteArmor заявила о краже 55 Гбайт конфиденциальных данных у компании Foxconn. Злоумышленники потребовали выкуп в размере 15 млн долларов США в криптовалюте, а в противном случае угрожают опубликовать похищенную информацию 19 декабря 2026 года. Представители Foxconn подтвердили СМИ, что серверы компании пострадали от кибератаки.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Раздача Strange Antiquities для EpicGames</title>
+        <link>https://freesteam.ru/2026/12/03/razdacha-strange-antiquities-dlya-epicgames/</link>
+        <guid isPermaLink="true">https://freesteam.ru/2026/12/03/razdacha-strange-antiquities-dlya-epicgames/</guid>
+        <pubDate>Thu, 03 Dec 2026 19:53:06 +0300</pubDate>
+        <description><![CDATA[Страница раздачи: https://store.epicgames.com/p/strange-antiquities-e37660 Входим под своим аккаунтом и жмем “Бесплатно”. Появится окно с заказом, сумма к которого должна составить 0$. Если все верно, жмём ОФОРМИТЬ ЗАКАЗ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Раздача MAFIA HOTEL для EpicGames</title>
+        <link>https://freesteam.ru/2026/12/03/razdacha-mafia-hotel-dlya-epicgames/</link>
+        <guid isPermaLink="true">https://freesteam.ru/2026/12/03/razdacha-mafia-hotel-dlya-epicgames/</guid>
+        <pubDate>Thu, 03 Dec 2026 19:53:04 +0300</pubDate>
+        <description><![CDATA[Страница раздачи: https://store.epicgames.com/p/mafia-hotel-eaea4c Входим под своим аккаунтом и жмем “Бесплатно”. Появится окно с заказом, сумма к которого должна составить 0$. Если все верно, жмём ОФОРМИТЬ ЗАКАЗ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>От LG в телевизорах может остаться одно название: компания обсуждает передачу производства китайским BOE и Haier</title>
+        <link>https://3dnews.ru/1152149</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152149</guid>
+        <pubDate>Thu, 03 Dec 2026 19:36:00 +0300</pubDate>
+        <description><![CDATA[LG пересматривает телевизионный бизнес и готова уступить часть производства китайским конкурентам. Компания обсуждает с BOE передачу выпуска ЖК-телевизоров на аутсорсинг или продажу этого направления, а с Haier &mdash; повышение рентабельности бизнеса. При этом LG не собирается отказываться от своего бренда: телевизоры по-прежнему будут продаваться под её маркой. Источник изображения: LG Electronics<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>От LG в телевизорах может остаться одно название: компания обсуждает передачу производства китайским BOE и Haier</title>
+        <link>https://3dnews.ru/1152149</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152149</guid>
+        <pubDate>Thu, 03 Dec 2026 19:36:00 +0300</pubDate>
+        <description><![CDATA[LG пересматривает телевизионный бизнес и готова уступить часть производства китайским конкурентам. Компания обсуждает с BOE передачу выпуска ЖК-телевизоров на аутсорсинг или продажу этого направления, а с Haier &mdash; повышение рентабельности бизнеса. При этом LG не собирается отказываться от своего бренда: телевизоры по-прежнему будут продаваться под её маркой. Источник изображения: LG Electronics<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Ведущий The Game Awards 2026 заинтриговал фанатов тизером The Witcher 4</title>
+        <link>https://3dnews.ru/1152153/vedushchiy-the-game-awards-2026-zaintrigoval-fanatov-tizerom-the-witcher-4</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152153/vedushchiy-the-game-awards-2026-zaintrigoval-fanatov-tizerom-the-witcher-4</guid>
+        <pubDate>Thu, 03 Dec 2026 19:28:00 +0300</pubDate>
+        <description><![CDATA[Горячо ожидаемый ролевой боевик с открытым миром The Witcher 4 от CD Projekt Red стал одной из главных звёзд The Game Awards 2024, но следующую церемонию пропустил. Дважды одну ошибку польская студия совершать не намерена.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Ведущий The Game Awards 2026 заинтриговал фанатов тизером The Witcher 4</title>
+        <link>https://3dnews.ru/1152153/vedushchiy-the-game-awards-2026-zaintrigoval-fanatov-tizerom-the-witcher-4</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152153/vedushchiy-the-game-awards-2026-zaintrigoval-fanatov-tizerom-the-witcher-4</guid>
+        <pubDate>Thu, 03 Dec 2026 19:28:00 +0300</pubDate>
+        <description><![CDATA[Горячо ожидаемый ролевой боевик с открытым миром The Witcher 4 от CD Projekt Red стал одной из главных звёзд The Game Awards 2024, но следующую церемонию пропустил. Дважды одну ошибку польская студия совершать не намерена.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Компания Pearl Abyss готовит три-четыре новые игры помимо DokeV</title>
+        <link>https://mmo13.ru/news/post-37020</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37020</guid>
+        <pubDate>Thu, 03 Dec 2026 19:01:53 +0300</pubDate>
+        <description><![CDATA[Компания Pearl Abyss работает над тремя-четырьмя новыми играми помимо приключенческого экшена DokeV.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Linux-уязвимость NFS2ROOT позволяет удаленно получить root-права</title>
+        <link>https://xakep.ru/2026/12/03/nfs2root/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/nfs2root/</guid>
+        <pubDate>Thu, 03 Dec 2026 18:30:00 +0300</pubDate>
+        <description><![CDATA[В ядре Linux обнаружили критическую уязвимость NFS2ROOT (CVE-2026-99362), которая оставалась незамеченной 12 лет. Проблема затрагивает серверную реализацию Network File System (NFS) и позволяет удаленным злоумышленникам получить root-права без аутентификации.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ</title>
+        <link>https://3dnews.ru/1152146</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152146</guid>
+        <pubDate>Thu, 03 Dec 2026 18:07:00 +0300</pubDate>
+        <description><![CDATA[Платформа Amazon Web Services и компания Anthropic объявили, что корпоративные клиенты теперь смогут запускать ИИ-модели Claude в своих собственных центрах обработки данных. Новый продукт для локального развёртывания станет доступен через сервисы AWS AI Factories и платформу для управления ИИ-моделями Bedrock. Источник изображения: Anthropic<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ</title>
+        <link>https://3dnews.ru/1152146/claude-vorvalsya-tuda-gde-pravyat-otkritie-modeli-anthropic-dogovorilas-s-amazon-o-lokalnom-zapuske-zakritogo-ii</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152146/claude-vorvalsya-tuda-gde-pravyat-otkritie-modeli-anthropic-dogovorilas-s-amazon-o-lokalnom-zapuske-zakritogo-ii</guid>
+        <pubDate>Thu, 03 Dec 2026 18:07:00 +0300</pubDate>
+        <description><![CDATA[Платформа Amazon Web Services и компания Anthropic объявили, что корпоративные клиенты теперь смогут запускать ИИ-модели Claude в своих собственных центрах обработки данных. Новый продукт для локального развёртывания станет доступен через сервисы AWS AI Factories и платформу для управления ИИ-моделями Bedrock.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ</title>
+        <link>https://3dnews.ru/1152146</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152146</guid>
+        <pubDate>Thu, 03 Dec 2026 18:07:00 +0300</pubDate>
+        <description><![CDATA[Платформа Amazon Web Services и компания Anthropic объявили, что корпоративные клиенты теперь смогут запускать ИИ-модели Claude в своих собственных центрах обработки данных. Новый продукт для локального развёртывания станет доступен через сервисы AWS AI Factories и платформу для управления ИИ-моделями Bedrock. Источник изображения: Anthropic<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ</title>
+        <link>https://3dnews.ru/1152144</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152144</guid>
+        <pubDate>Thu, 03 Dec 2026 18:05:00 +0300</pubDate>
+        <description><![CDATA[Ведущие китайские специалисты уверены, что стране не следует без необходимости замедлять исследования в сфере искусственного интеллекта. По их мнению, Пекин способен выбрать собственный путь развития, а усилия регуляторов должны быть направлены на обеспечение надёжности ИИ, а не на сдерживание технологического прогресса. Позиция экспертов стала ответом на призывы руководителей компаний OpenAI и Anthropic сбавить темпы разработки передовых систем ИИ. Источник изображений: unsplash.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ</title>
+        <link>https://3dnews.ru/1152144/razvitie-previshe-vsego-kitay-otverg-prizivi-anthropic-i-openai-pritormozit-razrabotku-peredovogo-ii</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152144/razvitie-previshe-vsego-kitay-otverg-prizivi-anthropic-i-openai-pritormozit-razrabotku-peredovogo-ii</guid>
+        <pubDate>Thu, 03 Dec 2026 18:05:00 +0300</pubDate>
+        <description><![CDATA[Ведущие китайские специалисты уверены, что стране не следует без необходимости замедлять исследования в сфере искусственного интеллекта. По их мнению, Пекин способен выбрать собственный путь развития, а усилия регуляторов должны быть направлены на обеспечение надёжности ИИ, а не на сдерживание технологического прогресса. Позиция экспертов стала ответом на призывы руководителей компаний OpenAI и Anthropic сбавить темпы разработки передовых систем ИИ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ</title>
+        <link>https://3dnews.ru/1152144</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152144</guid>
+        <pubDate>Thu, 03 Dec 2026 18:05:00 +0300</pubDate>
+        <description><![CDATA[Ведущие китайские специалисты уверены, что стране не следует без необходимости замедлять исследования в сфере искусственного интеллекта. По их мнению, Пекин способен выбрать собственный путь развития, а усилия регуляторов должны быть направлены на обеспечение надёжности ИИ, а не на сдерживание технологического прогресса. Позиция экспертов стала ответом на призывы руководителей компаний OpenAI и Anthropic сбавить темпы разработки передовых систем ИИ. Источник изображений: unsplash.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Инсайдер рассекретил новую однопользовательскую игру FromSoftware — первые подробности Ghostlights</title>
+        <link>https://3dnews.ru/1152145/insayder-rassekretil-novuyu-odnopolzovatelskuyu-igru-fromsoftware-pervie-podrobnosti-ghostlights</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152145/insayder-rassekretil-novuyu-odnopolzovatelskuyu-igru-fromsoftware-pervie-podrobnosti-ghostlights</guid>
+        <pubDate>Thu, 03 Dec 2026 17:50:00 +0300</pubDate>
+        <description><![CDATA[Заточенный под кооператив экшен Elden Ring Nightreign и ещё не вышедший PvPvE-боевик The Duskbloods разочаровали фанатов одиночных игр от японской студии FromSoftware, но скоро и на их улице может наступить праздник.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Инсайдер рассекретил новую однопользовательскую игру FromSoftware — первые подробности Ghostlights</title>
+        <link>https://3dnews.ru/1152145/insayder-rassekretil-novuyu-odnopolzovatelskuyu-igru-fromsoftware-pervie-podrobnosti-ghostlights</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152145/insayder-rassekretil-novuyu-odnopolzovatelskuyu-igru-fromsoftware-pervie-podrobnosti-ghostlights</guid>
+        <pubDate>Thu, 03 Dec 2026 17:50:00 +0300</pubDate>
+        <description><![CDATA[Заточенный под кооператив экшен Elden Ring Nightreign и ещё не вышедший PvPvE-боевик The Duskbloods разочаровали фанатов одиночных игр от японской студии FromSoftware, но скоро и на их улице может наступить праздник.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Паниковать рано, но готовиться пора: Великобритания установила срок перехода на постквантовое шифрование</title>
+        <link>https://3dnews.ru/1152142</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152142</guid>
+        <pubDate>Thu, 03 Dec 2026 17:21:00 +0300</pubDate>
+        <description><![CDATA[Пока власти США и крупнейшие технологические компании призывают как можно быстрее перевести интернет на постквантовое шифрование после тревожных открытий в области ИИ, Великобритания считает, что время на подготовку к новым угрозам ещё есть. При этом ведомство призывает не откладывать эту работу в долгий ящик: особо важные системы и данные необходимо начать защищать уже сейчас. Источник изображения: ncsc.gov.uk<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Паниковать рано, но готовиться пора: Великобритания установила срок перехода на постквантовое шифрование</title>
+        <link>https://3dnews.ru/1152142/britanskie-vlasti-prizvali-uskorit-perehod-na-postkvantovoe-shifrovanie</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152142/britanskie-vlasti-prizvali-uskorit-perehod-na-postkvantovoe-shifrovanie</guid>
+        <pubDate>Thu, 03 Dec 2026 17:21:00 +0300</pubDate>
+        <description><![CDATA[Пока власти США и крупнейшие технологические компании призывают как можно быстрее перевести интернет на постквантовое шифрование после тревожных открытий в области ИИ, Великобритания считает, что время на подготовку к новым угрозам ещё есть. При этом ведомство призывает не откладывать эту работу в долгий ящик: особо важные системы и данные необходимо начать защищать уже сейчас.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Паниковать рано, но готовиться пора: Великобритания установила срок перехода на постквантовое шифрование</title>
+        <link>https://3dnews.ru/1152142</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152142</guid>
+        <pubDate>Thu, 03 Dec 2026 17:21:00 +0300</pubDate>
+        <description><![CDATA[Пока власти США и крупнейшие технологические компании призывают как можно быстрее перевести интернет на постквантовое шифрование после тревожных открытий в области ИИ, Великобритания считает, что время на подготовку к новым угрозам ещё есть. При этом ведомство призывает не откладывать эту работу в долгий ящик: особо важные системы и данные необходимо начать защищать уже сейчас. Источник изображения: ncsc.gov.uk<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Представлен анимационный трейлер аниме-гачи OZ</title>
+        <link>https://mmo13.ru/news/post-37019</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37019</guid>
+        <pubDate>Thu, 03 Dec 2026 17:17:10 +0300</pubDate>
+        <description><![CDATA[Издатель Wemade Connect и студия Superblock опубликовали официальный анимационный трейлер бесплатной коллекционной ролевой игры OZ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>HPE готовит CXL-карту для «трансплантации» DDR4 в новые серверы</title>
+        <link>https://servernews.ru/1152138/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152138/</guid>
+        <pubDate>Thu, 03 Dec 2026 17:04:00 +0300</pubDate>
+        <description><![CDATA[HPE сообщила о подготовке карты расширения CXL, предназначенной для увеличения объёма памяти в современных серверах, в том числе ориентированных на ресурсоёмкие задачи ИИ. Полностью технические характеристики изделия пока не раскрываются. Но известно, что CXL-карта рассчитана на работу с модулями стандарта DDR4. <br />#hardware #hpe #cxl #ddr4 #утилизация #ram<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Tencent, Alibaba и ByteDance перераспределяют бюджеты для закупки китайских ускорителей вместо продуктов NVIDIA</title>
+        <link>https://servernews.ru/1152122/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152122/</guid>
+        <pubDate>Thu, 03 Dec 2026 16:57:00 +0300</pubDate>
+        <description><![CDATA[Часть бюджетов на 2027 год, предназначенных для покупки чипов NVIDIA и сопутствующих сервисов, компании Tencent, Alibaba и ByteDance перенаправят на приобретение китайских альтернатив на фоне усиления Вашингтоном торговых ограничений, сообщает SCMP. Дополнительным стимулом стало недавнее ужесточение Министерством торговли США ограничений на удалённый доступ китайским компаниям к ИИ-мощностям NVIDIA в третьих странах, в основном Юго-Восточной Азии. <br />#hardware #китай #ии #tencent #alibaba #bytedance #сша #санкции<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Cisco собралась в космос вместе с Thales Alenia</title>
+        <link>https://servernews.ru/1152115/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152115/</guid>
+        <pubDate>Thu, 03 Dec 2026 16:44:00 +0300</pubDate>
+        <description><![CDATA[Cisco объединит усилия с гигантом в области спутникостроения Thales Alenia Space, чтобы перенести свой опыт в области сетевых решений в космос, сообщает Data Centre Dynamics. Подписанный двумя компаниям меморандум о взаимопонимании предполагает совместную разработку орбитальной компьютерной инфраструктуры, которая сможет подключаться к сетям, &laquo;используемым организациями сегодня&raquo;. <br />#hardware #cisco #thalesaleniaspace #космос #спутник #цод<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Биткоин пробил двухлетний минимум — угроза шифрованию напугала крипторынок</title>
+        <link>https://3dnews.ru/1152140/bitkoin-probil-dvuhletniy-minimum-ugroza-shifrovaniyu-napugala-kriptorinok</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152140/bitkoin-probil-dvuhletniy-minimum-ugroza-shifrovaniyu-napugala-kriptorinok</guid>
+        <pubDate>Thu, 03 Dec 2026 16:37:00 +0300</pubDate>
+        <description><![CDATA[Стоимость биткоина снизилась до самого низкого уровня более чем за два года из-за опасений, что достижения в области искусственного интеллекта и квантовых вычислений могут подставить под угрозу алгоритмы шифрования и безопасность цифровых активов.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Подражатель LockBit. Как я не расшифровал файлы, но поймал злодея</title>
+        <link>https://xakep.ru/2026/12/03/lockbit/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/lockbit/</guid>
+        <pubDate>Thu, 03 Dec 2026 16:30:00 +0300</pubDate>
+        <description><![CDATA[<a href="/tag/vybor-redaktora/">Для подписчиков</a><br/>Если твой клиент пишет тебе в четыре утра, это никогда не бывает хорошим знаком. Либо кто-то умер, либо случилось что-то похуже. В моем случае оказалось похуже. Админ из дизайн-агентства просит о помощи!<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>WhatsApp, Telegram и Trust Wallet призывают пользователей iOS обновить ОС</title>
+        <link>https://xakep.ru/2026/12/03/ios-warnings/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/ios-warnings/</guid>
+        <pubDate>Thu, 03 Dec 2026 15:30:06 +0300</pubDate>
+        <description><![CDATA[Разработчики WhatsApp, Telegram и криптовалютного кошелька Trust Wallet предупредили пользователей iOS о массовых атаках на устройства под управлением устаревших версий ОС. Для заражения таких устройств малварью достаточно простого посещения вредоносного сайта, поэтому в WhatsApp решили сделать обновление ОС обязательным условием для дальнейшего использования мессенджера.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>ARC Raiders неожиданно добавили в подписку Game Pass</title>
+        <link>https://mmo13.ru/news/post-37018</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37018</guid>
+        <pubDate>Thu, 03 Dec 2026 15:14:01 +0300</pubDate>
+        <description><![CDATA[Мультиплеерный экстракшен-шутер от третьего лица ARC Raiders внезапно пополнил каталог Game Pass без предварительного объявления.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В раннем доступе вышел PvPvE-экстракшен HUNGER</title>
+        <link>https://mmo13.ru/news/post-37017</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37017</guid>
+        <pubDate>Thu, 03 Dec 2026 15:03:57 +0300</pubDate>
+        <description><![CDATA[Студия GOOD FUN CORP выпустила в раннем доступе на мрачный PvPvE-экшен HUNGER, объединяющий элементы слэшера, ролевой игры и хоррора в сеттинге охваченной чумой наполеоновской Европы.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Шифрование всё-таки сломали? Власти США и бигтехи призвали срочно менять криптографию после открытий ИИ, о которых пока молчат</title>
+        <link>https://3dnews.ru/1152130/vremeni-na-raskachku-net-bigtehi-prizvali-srochno-perevesti-ves-internet-na-postkvantovoe-shifrovanie</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152130/vremeni-na-raskachku-net-bigtehi-prizvali-srochno-perevesti-ves-internet-na-postkvantovoe-shifrovanie</guid>
+        <pubDate>Thu, 03 Dec 2026 15:00:00 +0300</pubDate>
+        <description><![CDATA[ИИ, похоже, действительно научился взламывать популярные методы шифрования. Такой вывод напрашивается потому, что власти США забили тревогу и призвали поскорее перейти на постквантовое шифрование после того, как ознакомились с закрытыми исследованиями разработчиков ИИ, а Amazon, Apple, Google, Microsoft и другие ИТ-гиганты поддержали призыв. При этом что именно обнаружил ИИ, пока не раскрывается.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Moody’s: в 2027 году капзатраты американских гиперскейлеров на ИИ-инфраструктуру превысят $1 трлн</title>
+        <link>https://servernews.ru/1152119/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152119/</guid>
+        <pubDate>Thu, 03 Dec 2026 14:53:00 +0300</pubDate>
+        <description><![CDATA[По оценкам Moody&rsquo;s Ratings, капитальные затраты пяти американских гиперскейлеров &mdash; Amazon, Google, M**a, Microsoft, Oracle &mdash; и CoreWeave в 2027 году превысят $1 трлн. При этом опасения, связанные с ростом долговой нагрузки, становятся всё серьёзнее, сообщает Datacenter Dynamics. Расходы продолжат расти, но связанный с ними денежный поток будет отставать от объёмов инвестиций, поэтому ожидаются дополнительные заимствования на публичных и частных рынках капитала. <br />#hardware #цод #инвестиции #финансы #сша #прогноз #ff #coreweave #microsoft #amazon #oracle #google<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>ООН озабочена: в мире ежегодно куда-то девается свыше 6 млн тонн аккумуляторов — это больше пирамиды Хеопса</title>
+        <link>https://3dnews.ru/1152136</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152136</guid>
+        <pubDate>Thu, 03 Dec 2026 14:41:00 +0300</pubDate>
+        <description><![CDATA[ООН впервые представила глобальный статистический обзор рынка аккумуляторов и отработанных батарей &mdash; Global Batteries Monitor. Документ даёт властям и бизнесу обоснованную оценку состояния и прогноз развития рынка аккумуляторов. Он направлен в первую очередь на перевод производства батарей на принципы циркулярной экономики, позволяющей минимизировать потери сырья и затраты на его добычу и переработку, а также снизить ущерб для окружающей среды. Источник изображения: ИИ-генерация ChatGPT/3DNews<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>ООН озабочена: в мире ежегодно куда-то девается свыше 6 млн тонн аккумуляторов — это больше пирамиды Хеопса</title>
+        <link>https://3dnews.ru/1152136</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152136</guid>
+        <pubDate>Thu, 03 Dec 2026 14:41:00 +0300</pubDate>
+        <description><![CDATA[ООН впервые представила глобальный статистический обзор рынка аккумуляторов и отработанных батарей &mdash; Global Batteries Monitor. Документ даёт властям и бизнесу обоснованную оценку состояния и прогноз развития рынка аккумуляторов. Он направлен в первую очередь на перевод производства батарей на принципы циркулярной экономики, позволяющей минимизировать потери сырья и затраты на его добычу и переработку, а также снизить ущерб для окружающей среды. Источник изображения: ИИ-генерация ChatGPT/3DNews<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Granblue Fantasy: Relink получила патч 2.1.1 с системой заполнения пустых слотов в отряде и другими улучшениями</title>
+        <link>https://mmo13.ru/news/post-37016</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37016</guid>
+        <pubDate>Thu, 03 Dec 2026 14:40:54 +0300</pubDate>
+        <description><![CDATA[Для ролевого экшена Granblue Fantasy: Relink вышло крупное обновление 2.1.1. Вместе с ним в игре появилась система Backup Reserve для открытого матчмейкинга, автоматически заполняющая пустые места в отряде персонажами других игроков.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Показания не сошлись: главный юрист Nvidia рассказал Конгрессу США то, о чём «забыл» Хуанг</title>
+        <link>https://3dnews.ru/1152137</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152137</guid>
+        <pubDate>Thu, 03 Dec 2026 14:33:00 +0300</pubDate>
+        <description><![CDATA[Главный юрисконсульт Nvidia Тим Тетер (Tim Teter) в ходе закрытого процесса дачи показаний в Конгрессе представил более глубокую картину об уязвимостях в системе национальной безопасности. И его слова порой противоречили тому, что накануне говорил законодателям гендиректор компании Дженсен Хуанг (Jensen Huang). Тим Тетер. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Показания не сошлись: главный юрист Nvidia рассказал Конгрессу США то, о чём «забыл» Хуанг</title>
+        <link>https://3dnews.ru/1152137</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152137</guid>
+        <pubDate>Thu, 03 Dec 2026 14:33:00 +0300</pubDate>
+        <description><![CDATA[Главный юрисконсульт Nvidia Тим Тетер (Tim Teter) в ходе закрытого процесса дачи показаний в Конгрессе представил более глубокую картину об уязвимостях в системе национальной безопасности. И его слова порой противоречили тому, что накануне говорил законодателям гендиректор компании Дженсен Хуанг (Jensen Huang). Тим Тетер. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Футбольный экшен Galanos с тремя воротами и сражениями получил первый геймплейный трейлер</title>
+        <link>https://mmo13.ru/news/post-37015</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37015</guid>
+        <pubDate>Thu, 03 Dec 2026 14:21:19 +0300</pubDate>
+        <description><![CDATA[Студия Bahuzu Games совместно с издателем Joygame Select представила первый геймплейный трейлер многопользовательского спортивного экшена Galanos. Игра объединяет футбол с командными сражениями от третьего лица в формате «5 на 5».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>DayOne разорвёт отношения со Speedmatrix — малайзийским подразделением Megaspeed на фоне новых ограничений США</title>
+        <link>https://servernews.ru/1152131/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152131/</guid>
+        <pubDate>Thu, 03 Dec 2026 14:17:00 +0300</pubDate>
+        <description><![CDATA[DayOne Data Centers (бывшая GDS International) расторгает контракты со Speedmatrix &mdash; подразделением Megaspeed International Pte Ltd. Это очередной владелец ЦОД, отказавшийся от дальнейшего взаимодействия с сингапурской компанией на фоне скандала вокруг предполагаемой незаконной поставки чипов NVIDIA в КНР, сообщает сингапурская The Edge. <br />#hardware #цод #санкции #сша #китай #сингапур #ии #dayone #малайзия<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Анатомия антивирусной защиты. Предзаказ книги «Обход антивирусов на практике»</title>
+        <link>https://xakep.ru/2026/12/03/av-book-preorders/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/av-book-preorders/</guid>
+        <pubDate>Thu, 03 Dec 2026 14:00:01 +0300</pubDate>
+        <description><![CDATA[Как антивирусы распознают вредоносный код, что происходит внутри антивирусного движка и почему даже современные технологии защиты не гарантируют обнаружения всех угроз? Об этом реверс-инженер и постоянный автор «Хакера» Mr.Grogrig рассказывает в своей новой книге «Обход антивирусов на практике», которую еще можно купить по специальной цене (действует только на время сбора предварительных заказов).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Starlink возвращает 1 тыс. спутников с орбиты на Землю из-за новых требований безопасности</title>
+        <link>https://servernews.ru/1152127/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152127/</guid>
+        <pubDate>Thu, 03 Dec 2026 13:33:00 +0300</pubDate>
+        <description><![CDATA[Входящая в состав SpaceX компания Starlink Илона Маска (Elon Musk) намерена свести с орбиты около 1 тыс. спутников связи, чтобы обеспечить соответствие группировки новым требованиям безопасности. По последним данным, общее количество действующих спутников на орбите составило около 17 тыс. аппаратов, из них более 11 тыс. приходилось на Starlink, сообщает The Register. Тем временем американский регулятор дал SpaceX разрешение на вывод на орбиту миллиона спутников-ЦОД. <br />#спутник #космос #spacex #starlink #сети<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>АНБ США и крупнейшие ИТ-компании настаивают на ускоренном внедрении постквантовой криптографии</title>
+        <link>https://xakep.ru/2026/12/03/pqc-warning/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/pqc-warning/</guid>
+        <pubDate>Thu, 03 Dec 2026 13:30:24 +0300</pubDate>
+        <description><![CDATA[Агентство национальной безопасности США (АНБ) и восемь ИТ-компаний (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle) призвали организации ускорить переход на постквантовую криптографию. Причиной стали новые открытия в области криптоанализа, сделанные с помощью ИИ. Подробности пока не раскрываются, однако глава Cloudflare рекомендовал считать потенциально уязвимыми все системы, использующие RSA и криптографию на эллиптических кривых (ECC).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В семействе HPE ProLiant Gen13 появились серверы среднего уровня на базе AMD EPYC Venice</title>
+        <link>https://servernews.ru/1152120/</link>
+        <guid isPermaLink="true">https://servernews.ru/1152120/</guid>
+        <pubDate>Thu, 03 Dec 2026 13:30:00 +0300</pubDate>
+        <description><![CDATA[Компания HPE расширила ассортимент серверов ProLiant Gen13 на аппаратной платформе AMD EPYC Venice 9006 (в исполнении SP8). В дополнение к высокопроизводительным моделям 500-й серии, дебютировавшим в октябре, в семейство вошли системы для массового сегмента 300-й серии &mdash; машины ProLiant Gen13 DL325, DL345, DL365 и DL385. <br />#hardware #hpe #amd #epyc #venice #сервер<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Apple готовится торговать прямо через ChatGPT и других ИИ-ботов</title>
+        <link>https://3dnews.ru/1152134/apple-gotovitsya-torgovat-pryamo-cherez-chatgpt-i-drugih-iibotov</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152134/apple-gotovitsya-torgovat-pryamo-cherez-chatgpt-i-drugih-iibotov</guid>
+        <pubDate>Thu, 03 Dec 2026 13:23:00 +0300</pubDate>
+        <description><![CDATA[Apple изучает решения, которые позволят потребителям приобретать её продукцию напрямую в интерфейсах чат-ботов с искусственным интеллектом. Компания традиционно стремится контролировать качество процесса покупок, чтобы защитить свой бренд. Но ИИ-агенты всё чаще принимают решения о покупках среди потребителей, и Apple придётся встречаться с покупателями на конкурирующих платформах.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Состоялся релиз ролевого экшена Edge of Memories от авторов Edge Of Eternity</title>
+        <link>https://mmo13.ru/news/post-37014</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37014</guid>
+        <pubDate>Thu, 03 Dec 2026 12:36:33 +0300</pubDate>
+        <description><![CDATA[Французская студия Midgar Studio, известная по ролевой игре Edge Of Eternity, выпустила свой новый проект под названием Edge of Memories. Игра доступна на PC, PlayStation 5 и Xbox Series X|S.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Нет диска — нет проблем: спустя всего неделю GTA VI уже стала самой продаваемой игрой американской розницы за 2026 год</title>
+        <link>https://3dnews.ru/1152132/net-diska-net-problem-spustya-vsego-nedelyu-gta-vi-uge-stala-samoy-prodavaemoy-igroy-amerikanskoy-roznitsi-za-2026-god</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152132/net-diska-net-problem-spustya-vsego-nedelyu-gta-vi-uge-stala-samoy-prodavaemoy-igroy-amerikanskoy-roznitsi-za-2026-god</guid>
+        <pubDate>Thu, 03 Dec 2026 12:31:00 +0300</pubDate>
+        <description><![CDATA[Скандальное решение Rockstar Games положить в коробочное издание GTA VI вместо диска код на скачивание цифровой версии не отразилось на популярности нашумевшего криминального боевика в рознице.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Нет диска — нет проблем: спустя всего неделю GTA VI уже стала самой продаваемой игрой американской розницы за 2026 год</title>
+        <link>https://3dnews.ru/1152132/net-diska-net-problem-spustya-vsego-nedelyu-gta-vi-uge-stala-samoy-prodavaemoy-igroy-amerikanskoy-roznitsi-za-2026-god</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152132/net-diska-net-problem-spustya-vsego-nedelyu-gta-vi-uge-stala-samoy-prodavaemoy-igroy-amerikanskoy-roznitsi-za-2026-god</guid>
+        <pubDate>Thu, 03 Dec 2026 12:31:00 +0300</pubDate>
+        <description><![CDATA[Скандальное решение Rockstar Games положить в коробочное издание GTA VI вместо диска код на скачивание цифровой версии не отразилось на популярности нашумевшего криминального боевика в рознице.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В Telegram появилась алгоритмическая лента новостей</title>
+        <link>https://xakep.ru/2026/12/03/telegram-news/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/telegram-news/</guid>
+        <pubDate>Thu, 03 Dec 2026 11:30:20 +0300</pubDate>
+        <description><![CDATA[Основатель мессенджера Telegram Павел Дуров (внесен в перечень террористов и экстремистов Росфинмониторинга) представил ряд нововведений на конференции Blockchain Life 2026 в Дубае. Одним из самых масштабных изменений стало появление отдельной новостной ленты с алгоритмическими рекомендациями. Теперь при подписке каналы по умолчанию попадают в новую ленту, а чтобы читать их как раньше, в привычном списке чатов, нужно дополнительно нажать кнопку «Добавить в чаты».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>ИИ спутал планы японской Rapidus: массовый выпуск самых передовых 2-нм чипов отложили как минимум на год</title>
+        <link>https://3dnews.ru/1152125</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152125</guid>
+        <pubDate>Thu, 03 Dec 2026 10:47:00 +0300</pubDate>
+        <description><![CDATA[Японская компания Rapidus пересмотрела график освоения 2-нм техпроцесса и решила запускать производство поэтапно. Первые микросхемы планируется выпустить во второй половине 2027 финансового года, однако наиболее сложные и производительные чипы для систем искусственного интеллекта появятся позднее &mdash; не ранее 2028 года. В зависимости от сложности разработок и требований заказчиков сроки могут сдвинуться ещё дальше. Источник изображения: rapidus.inc<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>ИИ спутал планы японской Rapidus: массовый выпуск самых передовых 2-нм чипов отложили как минимум на год</title>
+        <link>https://3dnews.ru/1152125</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152125</guid>
+        <pubDate>Thu, 03 Dec 2026 10:47:00 +0300</pubDate>
+        <description><![CDATA[Японская компания Rapidus пересмотрела график освоения 2-нм техпроцесса и решила запускать производство поэтапно. Первые микросхемы планируется выпустить во второй половине 2027 финансового года, однако наиболее сложные и производительные чипы для систем искусственного интеллекта появятся позднее &mdash; не ранее 2028 года. В зависимости от сложности разработок и требований заказчиков сроки могут сдвинуться ещё дальше. Источник изображения: rapidus.inc<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Путешествовать по миру Fallout 76 теперь можно вместе с питомцами</title>
+        <link>https://mmo13.ru/news/post-37013</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37013</guid>
+        <pubDate>Thu, 03 Dec 2026 10:41:45 +0300</pubDate>
+        <description><![CDATA[Многопользовательский шутер с элементами выживания Fallout 76 получил крупное обновление World Pets, которое превратило питомцев из C.A.M.P. в полноценных спутников для путешествий и боев в открытом мире.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Tecno придумала револьверную камеру для смартфонов — три объектива работают с одним сенсором</title>
+        <link>https://3dnews.ru/1152123</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152123</guid>
+        <pubDate>Thu, 03 Dec 2026 10:34:00 +0300</pubDate>
+        <description><![CDATA[Бренд электроники Tecno представил на мероприятии Future Lens концепт смартфона, в котором предложил переосмыслить конструкцию камер на мобильных устройствах. Производитель совместил один сенсор с тремя объективами. Компания представила ещё два концепта, посвящённых оригинальным оптическим решениям для мобильной съёмки.   Источник изображения: Tecno<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Tecno придумала револьверную камеру для смартфонов — три объектива работают с одним сенсором</title>
+        <link>https://3dnews.ru/1152123</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152123</guid>
+        <pubDate>Thu, 03 Dec 2026 10:34:00 +0300</pubDate>
+        <description><![CDATA[Бренд электроники Tecno представил на мероприятии Future Lens концепт смартфона, в котором предложил переосмыслить конструкцию камер на мобильных устройствах. Производитель совместил один сенсор с тремя объективами. Компания представила ещё два концепта, посвящённых оригинальным оптическим решениям для мобильной съёмки.   Источник изображения: Tecno<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>От утечек до коррупционных схем. Как DLP-система помогает выявлять внутренние риски компании</title>
+        <link>https://xakep.ru/2026/12/03/solar-dozor/</link>
+        <guid isPermaLink="true">https://xakep.ru/2026/12/03/solar-dozor/</guid>
+        <pubDate>Thu, 03 Dec 2026 10:30:52 +0300</pubDate>
+        <description><![CDATA[Руководитель размещает проектные документы во внешнем облаке. Сотрудник копирует на USB-накопитель таблицу с персональными данными, хотя подрядчику нужна только часть сведений. А другие работники обсуждают возможность «подзаработать» на тех или иных схемах в новом филиале. На первый взгляд, это разные истории, но у них есть общее. Все они связаны с рисками, которые возникают внутри любой организации.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Аниме-гача «Позывной Кедр» стала доступна в Японии</title>
+        <link>https://mmo13.ru/news/post-37012</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37012</guid>
+        <pubDate>Thu, 03 Dec 2026 10:08:58 +0300</pubDate>
+        <description><![CDATA[Студия GENMUGAME объявила о выходе японской версии аниме-гачи под названием «Позывной Кедр». Игра доступна на мобильных устройствах под управлением iOS (App Store) и Android (Google Play, Apkpure).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Минцифры: массового отключения смартфонов россиян от связи с 1 апреля не будет</title>
+        <link>https://3dnews.ru/1152121</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152121</guid>
+        <pubDate>Thu, 03 Dec 2026 10:04:00 +0300</pubDate>
+        <description><![CDATA[Массового отключения средств связи с 1 апреля 2027 года не случится, заверили в Минцифры &mdash; данные об уже работающих в мобильных сетях устройствах будут автоматически переданы в базу IMEI. Самостоятельно регистрировать через &laquo;Госуслуги&raquo; придётся только новую технику. Минцифры официально опровергло информацию о том, что с 1 апреля владельцы незарегистрированных смартфонов массово лишатся доступа к мобильной связи. Сведения об устройствах, которые уже используются, автоматически поступят в базу от операторов связи, Федеральной таможенной службы и правоохранительных органов. Самостоятельно регистрировать придётся только те устройства, которые не занесены в базу и подключаются к российским сетям после указанной даты.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Минцифры: массового отключения смартфонов россиян от связи с 1 апреля не будет</title>
+        <link>https://3dnews.ru/1152121</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152121</guid>
+        <pubDate>Thu, 03 Dec 2026 10:04:00 +0300</pubDate>
+        <description><![CDATA[Массового отключения средств связи с 1 апреля 2027 года не случится, заверили в Минцифры &mdash; данные об уже работающих в мобильных сетях устройствах будут автоматически переданы в базу IMEI. Самостоятельно регистрировать через &laquo;Госуслуги&raquo; придётся только новую технику. Минцифры официально опровергло информацию о том, что с 1 апреля владельцы незарегистрированных смартфонов массово лишатся доступа к мобильной связи. Сведения об устройствах, которые уже используются, автоматически поступят в базу от операторов связи, Федеральной таможенной службы и правоохранительных органов. Самостоятельно регистрировать придётся только те устройства, которые не занесены в базу и подключаются к российским сетям после указанной даты.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Тот редкий случай, когда сравнение до и после не нужно»: моддер впечатлил игроков новой демонстрацией Dark Souls 3 с трассировкой пути</title>
+        <link>https://3dnews.ru/1152118</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152118</guid>
+        <pubDate>Thu, 03 Dec 2026 09:54:00 +0300</pubDate>
+        <description><![CDATA[Нашумевший хардкорный ролевой экшен Dark Souls 3 от разработчиков из японской студии FromSoftware спустя 10 лет после релиза готовится выйти на новый уровень благодаря амбициозному графическому моду.   Источник изображения: Bandai Namco<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Тот редкий случай, когда сравнение до и после не нужно»: моддер впечатлил игроков новой демонстрацией Dark Souls 3 с трассировкой пути</title>
+        <link>https://3dnews.ru/1152118/tot-redkiy-sluchay-kogda-sravnenie-do-i-posle-ne-nugno-modder-vpechatlil-igrokov-novoy-demonstratsiey-dark-souls-3-s-trassirovkoy-puti</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152118/tot-redkiy-sluchay-kogda-sravnenie-do-i-posle-ne-nugno-modder-vpechatlil-igrokov-novoy-demonstratsiey-dark-souls-3-s-trassirovkoy-puti</guid>
+        <pubDate>Thu, 03 Dec 2026 09:54:00 +0300</pubDate>
+        <description><![CDATA[Нашумевший хардкорный ролевой экшен Dark Souls 3 от разработчиков из японской студии FromSoftware спустя 10 лет после релиза готовится выйти на новый уровень благодаря амбициозному графическому моду.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>«Тот редкий случай, когда сравнение до и после не нужно»: моддер впечатлил игроков новой демонстрацией Dark Souls 3 с трассировкой пути</title>
+        <link>https://3dnews.ru/1152118</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152118</guid>
+        <pubDate>Thu, 03 Dec 2026 09:54:00 +0300</pubDate>
+        <description><![CDATA[Нашумевший хардкорный ролевой экшен Dark Souls 3 от разработчиков из японской студии FromSoftware спустя 10 лет после релиза готовится выйти на новый уровень благодаря амбициозному графическому моду.   Источник изображения: Bandai Namco<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>На первое глобальное тестирование MIRESI: Invisible Future уже можно подать заявку</title>
+        <link>https://mmo13.ru/news/post-37011</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37011</guid>
+        <pubDate>Thu, 03 Dec 2026 09:28:43 +0300</pubDate>
+        <description><![CDATA[Издатель Smilegate и студия CONTROL9 открыли прием заявок на первое глобальное закрытое бета-тестирование коллекционной ролевой игры MIRESI: Invisible Future.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>В Южной Корее и Японии стартовало закрытое тестирование тактической игры Gate of Gates</title>
+        <link>https://mmo13.ru/news/post-37010</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37010</guid>
+        <pubDate>Thu, 03 Dec 2026 09:11:44 +0300</pubDate>
+        <description><![CDATA[Компания Webzen объявила о начале закрытого бета-тестирования Gate of Gates — тактической игры в жанре Tower Defense, разработкой которой занимается южнокорейская студия Retray.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Take-Two добилась закрытия ещё 11 неофициальных версий GTA VI для ПК и намекнула на официальный порт</title>
+        <link>https://3dnews.ru/1152117</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152117</guid>
+        <pubDate>Thu, 03 Dec 2026 08:58:00 +0300</pubDate>
+        <description><![CDATA[Американский холдинг Take-Two Interactive (владелец Rockstar Games) продолжает охоту за неофициальными портами нашумевшего криминального боевика GTA VI на ПК и уже планирует официальный релиз.   Источник изображения: ResetEra (Hispanicguy)<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Take-Two добилась закрытия ещё 11 неофициальных версий GTA VI для ПК и намекнула на официальный порт</title>
+        <link>https://3dnews.ru/1152117/taketwo-dobilas-zakritiya-eshchyo-11-neofitsialnih-versiy-gta-vi-dlya-pk-i-nameknula-na-ofitsialniy-port</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152117/taketwo-dobilas-zakritiya-eshchyo-11-neofitsialnih-versiy-gta-vi-dlya-pk-i-nameknula-na-ofitsialniy-port</guid>
+        <pubDate>Thu, 03 Dec 2026 08:58:00 +0300</pubDate>
+        <description><![CDATA[Американский холдинг Take-Two Interactive (владелец Rockstar Games) продолжает охоту за неофициальными портами нашумевшего криминального боевика GTA VI на ПК и уже планирует официальный релиз.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Take-Two добилась закрытия ещё 11 неофициальных версий GTA VI для ПК и намекнула на официальный порт</title>
+        <link>https://3dnews.ru/1152117</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152117</guid>
+        <pubDate>Thu, 03 Dec 2026 08:58:00 +0300</pubDate>
+        <description><![CDATA[Американский холдинг Take-Two Interactive (владелец Rockstar Games) продолжает охоту за неофициальными портами нашумевшего криминального боевика GTA VI на ПК и уже планирует официальный релиз.   Источник изображения: ResetEra (Hispanicguy)<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>NC начала разработку новой игры под кодовым названием Project N, возможно это Lineage 2 Classic</title>
+        <link>https://mmo13.ru/news/post-37009</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37009</guid>
+        <pubDate>Thu, 03 Dec 2026 08:42:45 +0300</pubDate>
+        <description><![CDATA[Компания NC приступила к разработке новой игры под рабочим названием Project N. По данным южнокорейского издания MTN, проект может оказаться классической версией MMORPG Lineage 2, однако официального подтверждения этой информации пока нет.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>Создатели Wuthering Waves  анонсировали динамичный кооперативный экшен Burn Nor Blaze</title>
+        <link>https://mmo13.ru/news/post-37008</link>
+        <guid isPermaLink="true">https://mmo13.ru/news/post-37008</guid>
+        <pubDate>Thu, 03 Dec 2026 08:28:38 +0300</pubDate>
+        <description><![CDATA[Студия Kuro Games, известная по аниме-экшену Wuthering Waves, представила свой первый кооперативный экшен под названием Burn Nor Blaze. Вместе с анонсом авторы опубликовали два дебютных ролика с демонстрацией игрового процесса и концепции проекта.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>UGREEN выпустила универсальное зарядное устройство S534 для путешественников</title>
+        <link>https://3dnews.ru/1152038</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152038</guid>
+        <pubDate>Thu, 03 Dec 2026 08:05:13 +0300</pubDate>
+        <description><![CDATA[Компания UGREEN стала официальным спонсором саммита АТЭС 2026, прошедшего 18&ndash;19 ноября в китайском Шэньчжэне. Одним из продуктов бренда, который вошёл в официальный подарочный набор участников Саммита деловых людей АТЭС, стал универсальный дорожный адаптер UGREEN GaN 45W (S534).   UGREEN S534 объединяет в одном корпусе универсальную розетку переменного тока, американскую розетку переменного тока, а также четыре USB-порта: два USB Type-C и два USB Type-A. Устройство позволяет одновременно подключать несколько гаджетов, включая смартфоны, планшеты и ноутбуки. Максимальная выходная мощность USB-C составляет 45 Вт, предусмотрена поддержка Power Delivery и технологии Samsung Super Fast Charging 2.0.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
+    </item>
+    <item>
+        <title>UGREEN выпустила универсальное зарядное устройство S534 для путешественников</title>
+        <link>https://3dnews.ru/1152038</link>
+        <guid isPermaLink="true">https://3dnews.ru/1152038</guid>
+        <pubDate>Thu, 03 Dec 2026 08:05:13 +0300</pubDate>
+        <description><![CDATA[Компания UGREEN стала официальным спонсором саммита АТЭС 2026, прошедшего 18&ndash;19 ноября в китайском Шэньчжэне. Одним из продуктов бренда, который вошёл в официальный подарочный набор участников Саммита деловых людей АТЭС, стал универсальный дорожный адаптер UGREEN GaN 45W (S534).   UGREEN S534 объединяет в одном корпусе универсальную розетку переменного тока, американскую розетку переменного тока, а также четыре USB-порта: два USB Type-C и два USB Type-A. Устройство позволяет одновременно подключать несколько гаджетов, включая смартфоны, планшеты и ноутбуки. Максимальная выходная мощность USB-C составляет 45 Вт, предусмотрена поддержка Power Delivery и технологии Samsung Super Fast Charging 2.0.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Разработчики игр получили новый способ экономить место на SSD — Microsoft выпустила DirectStorage 1.4 со сжатием текстур до 50 %</title>
@@ -44,26 +674,12 @@
     </item>
     <item>
         <title>Tesla и SpaceX представили ИИ-модель Groktimus — она может играть в Diablo IV, но предназначена не для этого</title>
-        <link>https://3dnews.ru/1152109/tesla-i-spacex-predstavili-iimodel-groktimus-ona-moget-igrat-v-diablo-iv-no-prednaznachena-ne-dlya-etogo</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152109/tesla-i-spacex-predstavili-iimodel-groktimus-ona-moget-igrat-v-diablo-iv-no-prednaznachena-ne-dlya-etogo</guid>
-        <pubDate>Wed, 02 Dec 2026 23:29:00 +0300</pubDate>
-        <description><![CDATA[Tesla и SpaceX представили Groktimus &mdash; новую ИИ-модель, которая способна играть в Diablo IV, наблюдая за экраном и используя мышь и клавиатуру так же, как это делает человек. Однако главная цель проекта заключается в создании ИИ для самостоятельной работы с компьютером и выполнения повседневных задач.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Tesla и SpaceX представили ИИ-модель Groktimus — она может играть в Diablo IV, но предназначена не для этого</title>
         <link>https://3dnews.ru/1152109</link>
         <guid isPermaLink="true">https://3dnews.ru/1152109</guid>
         <pubDate>Wed, 02 Dec 2026 23:29:00 +0300</pubDate>
         <description><![CDATA[Tesla и SpaceX представили Groktimus &mdash; новую ИИ-модель, которая способна играть в Diablo IV, наблюдая за экраном и используя мышь и клавиатуру так же, как это делает человек. Однако главная цель проекта заключается в создании ИИ для самостоятельной работы с компьютером и выполнения повседневных задач. Источник изображений: X / Tesla Super Intelligence<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Google ускорила голосовой Gemini втрое: ИИ научился отвечать вслух за 0,39 секунды</title>
-        <link>https://3dnews.ru/1152105/google-uskorila-golosovoy-gemini-vtroe-ii-nauchilsya-otvechat-vsluh-za-039-sekundi</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152105/google-uskorila-golosovoy-gemini-vtroe-ii-nauchilsya-otvechat-vsluh-za-039-sekundi</guid>
-        <pubDate>Wed, 02 Dec 2026 22:59:00 +0300</pubDate>
-        <description><![CDATA[Google представила две новые ИИ-модели Gemini 4 Live и Gemini 4 Live Translate для голосового общения и синхронного перевода. Они сокращают время ожидания ответа, поддерживают работу с видео в реальном времени и постепенно внедряются в сервисы компании, включая Gemini, Google Translate и Google Meet.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>Спустя шесть лет после анонса амбициозный зомби-экшен на выживание State of Decay 3 получил дату выхода, но лишь в раннем доступе</title>
         <link>https://3dnews.ru/1152106</link>
         <guid isPermaLink="true">https://3dnews.ru/1152106</guid>
@@ -79,24 +695,10 @@
     </item>
     <item>
         <title>Спустя шесть лет после анонса амбициозный зомби-экшен на выживание State of Decay 3 получил дату выхода, но лишь в раннем доступе</title>
-        <link>https://3dnews.ru/1152106/spustya-shest-let-posle-anonsa-ambitsiozniy-zombiekshen-na-vigivanie-state-of-decay-3-poluchil-datu-vihoda-no-lish-v-rannem-dostupe</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152106/spustya-shest-let-posle-anonsa-ambitsiozniy-zombiekshen-na-vigivanie-state-of-decay-3-poluchil-datu-vihoda-no-lish-v-rannem-dostupe</guid>
-        <pubDate>Wed, 02 Dec 2026 22:45:00 +0300</pubDate>
-        <description><![CDATA[Амбициозный зомби-экшен с элементами выживания State of Decay 3 от разработчиков из независимой сиэтлской студии Undead Labs спустя шесть лет после анонса обрёл не только дату выхода, но и нового издателя.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Спустя шесть лет после анонса амбициозный зомби-экшен на выживание State of Decay 3 получил дату выхода, но лишь в раннем доступе</title>
         <link>https://3dnews.ru/1152106</link>
         <guid isPermaLink="true">https://3dnews.ru/1152106</guid>
         <pubDate>Wed, 02 Dec 2026 22:45:00 +0300</pubDate>
         <description><![CDATA[Амбициозный зомби-экшен с элементами выживания State of Decay 3 от разработчиков из независимой сиэтлской студии Undead Labs спустя шесть лет после анонса обрёл не только дату выхода, но и нового издателя.   Источник изображений: Undead Labs<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Простая мини-игра в Borderlands 3 помогла учёным выявить бактерии, связанные с болезнями кишечника</title>
-        <link>https://3dnews.ru/1152102/prostaya-miniigra-v-borderlands-3-pomogla-uchyonim-viyavit-bakterii-svyazannie-s-boleznyami-kishechnika</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152102/prostaya-miniigra-v-borderlands-3-pomogla-uchyonim-viyavit-bakterii-svyazannie-s-boleznyami-kishechnika</guid>
-        <pubDate>Wed, 02 Dec 2026 21:59:00 +0300</pubDate>
-        <description><![CDATA[Международная группа учёных под руководством специалистов канадского Университета Макгилла обнаружила с помощью искусственного интеллекта два вида бактерий, по присутствию которых в организме человека можно распознать воспалительные заболевания кишечника. Обучить нейросеть помогли геймеры, проводившие время в научной мини-игре Borderlands Science внутри шутера Borderlands 3.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Простая мини-игра в Borderlands 3 помогла учёным выявить бактерии, связанные с болезнями кишечника</title>
@@ -118,13 +720,6 @@
         <guid isPermaLink="true">https://xakep.ru/2026/12/02/cloud-one-hack/</guid>
         <pubDate>Wed, 02 Dec 2026 20:30:04 +0300</pubDate>
         <description><![CDATA[По информации СМИ, хакеры проникли в инфраструктуру Военно-воздушных сил США, получив доступ к облачной платформе Cloud One. По данным источников, взлом помешал обновлению ПО и миграции приложений, однако критически важные и секретные системы от этой атаки не пострадали.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Утечка показала, как Half-Life 3 могла выглядеть в 2011 году</title>
-        <link>https://3dnews.ru/1152098/utechka-pokazala-kak-halflife-3-mogla-viglyadet-v-2011-godu</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152098/utechka-pokazala-kak-halflife-3-mogla-viglyadet-v-2011-godu</guid>
-        <pubDate>Wed, 02 Dec 2026 20:25:00 +0300</pubDate>
-        <description><![CDATA[Пока Valve продолжает втайне работать над секретной игрой под кодовым названием hlx (предполагаемая Half-Life 3), в открытый доступ попали скриншоты несостоявшегося триквела приключений Гордона Фримена.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Утечка показала, как Half-Life 3 могла выглядеть в 2011 году</title>
@@ -176,13 +771,6 @@
         <description><![CDATA[Грандиозный успех криминального боевика с открытым миром GTA VI от студии Rockstar Games, похоже, ударил по крупнейшей на ПК платформе цифровой дистрибуции &mdash; сервису Steam от компании Valve.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Релиз GTA VI ударил по Steam — выручка за ноябрь упала впервые в истории</title>
-        <link>https://3dnews.ru/1152093/reliz-gta-vi-udaril-po-steam-viruchka-za-noyabr-upala-vpervie-v-istorii</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152093/reliz-gta-vi-udaril-po-steam-viruchka-za-noyabr-upala-vpervie-v-istorii</guid>
-        <pubDate>Wed, 02 Dec 2026 19:08:00 +0300</pubDate>
-        <description><![CDATA[Грандиозный успех криминального боевика с открытым миром GTA VI от студии Rockstar Games, похоже, ударил по крупнейшей на ПК платформе цифровой дистрибуции &mdash; сервису Steam от компании Valve.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>В России утвердили государственную базу IMEI — незарегистрированным телефонам ограничат доступ к сетям</title>
         <link>https://3dnews.ru/1152094</link>
         <guid isPermaLink="true">https://3dnews.ru/1152094</guid>
@@ -204,60 +792,11 @@
         <description><![CDATA[Компания Xerox начала заменять сервисные наклейки с QR-кодами на принтерах, использующихся в Великобритании. Как выяснилось, срок регистрации одного из старых доменов компании истек, и теперь QR-коды, предназначенные для быстрого обращения в техническую поддержку, ведут на сайт с порнографическим контентом.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>К новогодним праздникам Google усилила встроенную в Android защиту от телефонных мошенников</title>
-        <link>https://3dnews.ru/1152089/k-novogodnim-prazdnikam-google-usilila-vstroennuyu-v-android-zashchitu-ot-telefonnih-moshennikov</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152089/k-novogodnim-prazdnikam-google-usilila-vstroennuyu-v-android-zashchitu-ot-telefonnih-moshennikov</guid>
-        <pubDate>Wed, 02 Dec 2026 17:45:00 +0300</pubDate>
-        <description><![CDATA[В преддверии новогодних праздников, когда растёт активность телефонных мошенников, направленная на покупателей и пожилых людей, Google выпустила обновление ПО для Android с рядом важных функций безопасности.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Дуров вернул стену: в Telegram появится лента новостей, но пока не для всех</title>
-        <link>https://3dnews.ru/1152088</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152088</guid>
-        <pubDate>Wed, 02 Dec 2026 16:46:00 +0300</pubDate>
-        <description><![CDATA[Глава Telegram Павел Дуров представил на конференции Blockchain Life 2026 в Дубае новые функции мессенджера, некоторые из которых уже заработали для аудитории. Платформа получила ленту новостей, автоматический перевод в личной переписке, агента искусственного интеллекта для Apple Mac и инфраструктуру Telegram Serverless. Источник изображений: kod.ru<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Дуров вернул стену: в Telegram появится лента новостей, но пока не для всех</title>
-        <link>https://3dnews.ru/1152088/derov-vernul-stenu-v-telegram-poyavitsya-lenta-novostey-no-poka-ne-dlya-vseh</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152088/derov-vernul-stenu-v-telegram-poyavitsya-lenta-novostey-no-poka-ne-dlya-vseh</guid>
-        <pubDate>Wed, 02 Dec 2026 16:46:00 +0300</pubDate>
-        <description><![CDATA[Глава Telegram Павел Дуров представил на конференции Blockchain Life 2026 в Дубае новые функции мессенджера, некоторые из которых уже заработали для аудитории. Платформа получила ленту новостей, автоматический перевод в личной переписке, агента искусственного интеллекта для Apple Mac и инфраструктуру Telegram Serverless.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Дуров вернул стену: в Telegram появится лента новостей, но пока не для всех</title>
-        <link>https://3dnews.ru/1152088</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152088</guid>
-        <pubDate>Wed, 02 Dec 2026 16:46:00 +0300</pubDate>
-        <description><![CDATA[Глава Telegram Павел Дуров представил на конференции Blockchain Life 2026 в Дубае новые функции мессенджера, некоторые из которых уже заработали для аудитории. Платформа получила ленту новостей, автоматический перевод в личной переписке, агента искусственного интеллекта для Apple Mac и инфраструктуру Telegram Serverless. Источник изображений: kod.ru<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Дыра в заплатке. Обходим патч Google и получаем вторую CVE в AppOpsService</title>
-        <link>https://xakep.ru/2026/12/02/appopsservice-cve/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/02/appopsservice-cve/</guid>
-        <pubDate>Wed, 02 Dec 2026 16:30:00 +0300</pubDate>
-        <description><![CDATA[<a href="/tag/vybor-redaktora/">Для подписчиков</a><br/>Сегодня мы разберем, как удалось обойти апрельский патч безопасности Android, закрывавший уязвимость в AppOpsService, и получить новую CVE. Построчно изучим изменения в коде AOSP, восстановим два обхода проверок атрибуции и покажем, как приложение без единого разрешения снова заставляет смартфон зависать и перезагружаться при попытке позвонить в службу спасения.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Стань автором «Хакера»!</title>
-        <link>https://xakep.ru/2026/12/02/call-for-authors/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/02/call-for-authors/</guid>
-        <pubDate>Wed, 02 Dec 2026 15:30:49 +0300</pubDate>
-        <description><![CDATA[«Хакеру» всегда нужны новые авторы, и ты можешь стать одним из них! Если ты интересуешься информационной безопасностью, программированием, реверс-инжинирингом, экспериментируешь с железом, софтом и нейросетями, исследуешь новые технологии или просто любишь разбираться в том, как все устроено, — нам наверняка есть что обсудить. Не упусти возможность вступить в ряды наших авторов и получить все, что им причитается.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>«Свою легенду я напишу сама» — Представлен сюжетный трейлер Делии в Vindictus: Defying Fate</title>
         <link>https://mmo13.ru/news/post-37005</link>
         <guid isPermaLink="true">https://mmo13.ru/news/post-37005</guid>
         <pubDate>Wed, 02 Dec 2026 14:59:10 +0300</pubDate>
         <description><![CDATA[Компания Nexon опубликовала новый сюжетный трейлер грядущего ролевого экшена Vindictus: Defying Fate, получивший название «Свою легенду я напишу сама».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Глава NVIDIA Дженсен Хуанг отрицает передачу конфиденциальных данных предполагаемой китайской шпионке</title>
-        <link>https://servernews.ru/1152080/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152080/</guid>
-        <pubDate>Wed, 02 Dec 2026 14:51:23 +0300</pubDate>
-        <description><![CDATA[Восстановленный в должности главы NVIDIA Дженсен Хуанг (Jensen Huang) выступил на заседаниях двух комитетов Конгресса США. В ходе выступлений он настаивал, что, хотя его любовные похождения вызвали потрясения в компании, он не раскрыл китайской шпионке никаких секретов, сообщает Silicon Angle. По словам Хуанга, он не считает, что когда-либо передавал Элис Хуанг конфиденциальную информацию об NVIDIA или &laquo;чём-либо другом&raquo;. <br />#hardware #nvidia #китай #сша #кадры #ии<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Зимний сезон «Ледяной рубеж» в Warface приносит новую спецоперацию и кроссовер с «Аллодами Онлайн»</title>
@@ -267,20 +806,6 @@
         <description><![CDATA[Astrum Entertainment объявила о старте зимнего сезона «Ледяной рубеж» в многопользовательском шутере от первого лица Warface. Сюжет обновления продолжает прошлую спецоперацию.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>«Ответы неудовлетворительны»: конгрессмены раскритиковали Хуанга после 12-часового допроса</title>
-        <link>https://3dnews.ru/1152086</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152086</guid>
-        <pubDate>Wed, 02 Dec 2026 14:34:00 +0300</pubDate>
-        <description><![CDATA[После 12-часового общения с гендиректором Nvidia Дженсеном Хуангом (Jensen Huang) в Капитолии, проходившего за закрытыми дверями, американские законодатели остались недовольны его ответами, которые назвали &laquo;неудовлетворительными&raquo;. Источник изображения: Mariia Berezovsky/unsplash.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Ответы неудовлетворительны»: конгрессмены раскритиковали Хуанга после 12-часового допроса</title>
-        <link>https://3dnews.ru/1152086</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152086</guid>
-        <pubDate>Wed, 02 Dec 2026 14:34:00 +0300</pubDate>
-        <description><![CDATA[После 12-часового общения с гендиректором Nvidia Дженсеном Хуангом (Jensen Huang) в Капитолии, проходившего за закрытыми дверями, американские законодатели остались недовольны его ответами, которые назвали &laquo;неудовлетворительными&raquo;. Источник изображения: Mariia Berezovsky/unsplash.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>В новом геймплейном трейлере Chasing KaleidoRIDER показали бои и свидания с героинями</title>
         <link>https://mmo13.ru/news/post-37003</link>
         <guid isPermaLink="true">https://mmo13.ru/news/post-37003</guid>
@@ -288,67 +813,11 @@
         <description><![CDATA[Студия Fizzglee Studio опубликовала новый трейлер с демонстрацией игрового процесса ролевой игры Chasing KaleidoRIDER.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Хуанг под присягой согласился, что санкционные ускорители Nvidia как-то попадали в Китай</title>
-        <link>https://3dnews.ru/1152081</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152081</guid>
-        <pubDate>Wed, 02 Dec 2026 14:07:00 +0300</pubDate>
-        <description><![CDATA[Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang) под присягой признал, что передовые ИИ-ускорители компании попадали в Китай. Этим заявлением он фактически отказался от многолетних заверений об отсутствии нарушений торговый ограничений, которые установили американские власти и которые запрещают подобную практику. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Хуанг под присягой согласился, что санкционные ускорители Nvidia как-то попадали в Китай</title>
-        <link>https://3dnews.ru/1152081</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152081</guid>
-        <pubDate>Wed, 02 Dec 2026 14:07:00 +0300</pubDate>
-        <description><![CDATA[Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang) под присягой признал, что передовые ИИ-ускорители компании попадали в Китай. Этим заявлением он фактически отказался от многолетних заверений об отсутствии нарушений торговый ограничений, которые установили американские власти и которые запрещают подобную практику. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Скандальная Megaspeed заключила контракты на подсанкционное оборудование NVIDIA на $13 млрд, в том числе с Alibaba и Inspur</title>
-        <link>https://servernews.ru/1152074/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152074/</guid>
-        <pubDate>Wed, 02 Dec 2026 14:00:00 +0300</pubDate>
-        <description><![CDATA[Сингапурская компания Megaspeed, некогда контролировавшаяся скандально известной Элис Хуанг (Alice Huang) и теперь оказавшаяся в эпицентре скандала с контрабандой, заключила контракты на поставку решений NVIDIA на $13,3 млрд, в отношении которых действует американский экспортный контроль. При этом в числе сделок в документах упоминаются соглашения со структурами Alibaba и Inspur, сообщает Reuters. <br />#hardware #ии #санкции #сша #китай #сингапур #nvidia #alibaba #inspur #сделка #финансы #малайзия #таиланд #индонезия<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>Valve впервые отказалась удалять из Steam запрещённый в России контент и нарвалась на крупный штраф</title>
         <link>https://3dnews.ru/1152083/valve-vpervie-otkazalas-udalyat-iz-steam-zapreshchyonniy-v-rossii-kontent-i-narvalas-na-krupniy-shtraf</link>
         <guid isPermaLink="true">https://3dnews.ru/1152083/valve-vpervie-otkazalas-udalyat-iz-steam-zapreshchyonniy-v-rossii-kontent-i-narvalas-na-krupniy-shtraf</guid>
         <pubDate>Wed, 02 Dec 2026 13:57:00 +0300</pubDate>
         <description><![CDATA[Оператор цифрового магазина Steam в лице американской компании Valve обычно исправно выполняет предписания Роскомнадзора и в целом соблюдает российское законодательство, но на этот раз что-то пошло не так.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Valve впервые отказалась удалять из Steam запрещённый в России контент и нарвалась на крупный штраф</title>
-        <link>https://3dnews.ru/1152083/valve-vpervie-otkazalas-udalyat-iz-steam-zapreshchyonniy-v-rossii-kontent-i-narvalas-na-krupniy-shtraf</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152083/valve-vpervie-otkazalas-udalyat-iz-steam-zapreshchyonniy-v-rossii-kontent-i-narvalas-na-krupniy-shtraf</guid>
-        <pubDate>Wed, 02 Dec 2026 13:57:00 +0300</pubDate>
-        <description><![CDATA[Оператор цифрового магазина Steam в лице американской компании Valve обычно исправно выполняет предписания Роскомнадзора и в целом соблюдает российское законодательство, но на этот раз что-то пошло не так.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Две модели OpenAI впервые прошли сложнейший тест на автономные кибератаки — организаторы случайно им помогли</title>
-        <link>https://3dnews.ru/1152077/dve-modeli-openai-vpervie-proshli-slogneyshiy-test-na-avtonomnie-kiberataki-organizatori-sluchayno-im-pomogli</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152077/dve-modeli-openai-vpervie-proshli-slogneyshiy-test-na-avtonomnie-kiberataki-organizatori-sluchayno-im-pomogli</guid>
-        <pubDate>Wed, 02 Dec 2026 13:46:00 +0300</pubDate>
-        <description><![CDATA[Две свежие ИИ-модели OpenAI &mdash; GPT-6 Astra и GPT-6.2 Astra &mdash; первыми успешно прошли сложнейший на сегодня тест AISI на автономное проведение кибератак &mdash; Zero Energy. Обе модели смогли получить учётные данные администратора в имитируемой корпоративной сети, проделав все операции без подсказок со стороны человека. Но есть подпортивший достижение нюанс: по невнимательности моделям дали больше информации по устройству атакуемой сети.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Публикация исследования Anthropic встревожила криптографов</title>
-        <link>https://xakep.ru/2026/12/02/anthropic-research/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/02/anthropic-research/</guid>
-        <pubDate>Wed, 02 Dec 2026 13:30:06 +0300</pubDate>
-        <description><![CDATA[На этой неделе компания Anthropic опубликовала четыре научные работы, посвященные криптографии на решетках. Исследования были подготовлены с помощью еще не представленных публике моделей Claude. Публикации этих работ предшествовали многочисленные слухи о том, что ИИ удалось взломать RSA-2048 и современные алгоритмы постквантовой криптографии. Как выяснилось, эти опасения были сильно преувеличены.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Создатели серий Trails и Ys не собираются отказываться от бумажных мануалов в коробках с играми</title>
-        <link>https://mmo13.ru/news/post-37002</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-37002</guid>
-        <pubDate>Wed, 02 Dec 2026 13:28:31 +0300</pubDate>
-        <description><![CDATA[Японская студия Nihon Falcom, наиболее известная по сериям Trails и Ys, рассказала о своем отношении к физическим изданиям.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Алиса AI» научилась выполнять поручения за пользователя — «Яндекс» открыл для всех доступ к ИИ-агенту «Действуй!»</title>
-        <link>https://3dnews.ru/1152076/alisa-ai-nauchilas-vipolnyat-porucheniya-za-polzovatelya-yandeks-otkril-dlya-vseh-dostup-k-iiagentu-deystvuy</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152076/alisa-ai-nauchilas-vipolnyat-porucheniya-za-polzovatelya-yandeks-otkril-dlya-vseh-dostup-k-iiagentu-deystvuy</guid>
-        <pubDate>Wed, 02 Dec 2026 13:27:00 +0300</pubDate>
-        <description><![CDATA[&laquo;Яндекс&raquo; открыл всем пользователям &laquo;Алисы AI&raquo; доступ к ИИ-агенту &laquo;Действуй!&raquo;, который может выполнять задачи по описанию в чате, взаимодействовать с различными сервисами и создавать приложения. Проверить его возможности можно на сайте alice.yandex.ru и в мобильном приложении в рамках опции &laquo;Алиса Плюс&raquo;.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Американская полиция сообщила о снижении уровня преступности после выхода GTA VI</title>
@@ -358,90 +827,6 @@
         <description><![CDATA[Десятилетиями видеоигры обвиняли в провоцировании реальных преступлений, однако долгожданный релиз криминального боевика с открытым миром GTA VI от Rockstar Games, похоже, имел обратный эффект.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Американская полиция сообщила о снижении уровня преступности после выхода GTA VI</title>
-        <link>https://3dnews.ru/1152078/amerikanskaya-politsiya-soobshchila-o-snigenii-urovnya-prestupnosti-posle-vihoda-gta-vi</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152078/amerikanskaya-politsiya-soobshchila-o-snigenii-urovnya-prestupnosti-posle-vihoda-gta-vi</guid>
-        <pubDate>Wed, 02 Dec 2026 12:57:00 +0300</pubDate>
-        <description><![CDATA[Десятилетиями видеоигры обвиняли в провоцировании реальных преступлений, однако долгожданный релиз криминального боевика с открытым миром GTA VI от Rockstar Games, похоже, имел обратный эффект.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>США перекрыли Китаю доступ к Nvidia — теперь местные бигтехи потратят миллиарды на чипы Huawei и других</title>
-        <link>https://3dnews.ru/1152075</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152075</guid>
-        <pubDate>Wed, 02 Dec 2026 12:36:00 +0300</pubDate>
-        <description><![CDATA[Tencent, Alibaba и ByteDance начали перераспределять часть своих бюджетов, первоначально запланированных на приобретение оборудования и вычислительных мощностей Nvidia, в пользу китайских аналогов. Причиной стали американские санкции, которые поставили под угрозу доступ к ресурсам, необходимым для развития технологий искусственного интеллекта. Источник изображения: alibabagroup.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>США перекрыли Китаю доступ к Nvidia — теперь местные бигтехи потратят миллиарды на чипы Huawei и других</title>
-        <link>https://3dnews.ru/1152075</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152075</guid>
-        <pubDate>Wed, 02 Dec 2026 12:36:00 +0300</pubDate>
-        <description><![CDATA[Tencent, Alibaba и ByteDance начали перераспределять часть своих бюджетов, первоначально запланированных на приобретение оборудования и вычислительных мощностей Nvidia, в пользу китайских аналогов. Причиной стали американские санкции, которые поставили под угрозу доступ к ресурсам, необходимым для развития технологий искусственного интеллекта. Источник изображения: alibabagroup.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Cerebras и NVIDIA «подружились» чипами для ускорения ИИ-агентов и инференса</title>
-        <link>https://servernews.ru/1152069/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152069/</guid>
-        <pubDate>Wed, 02 Dec 2026 12:30:00 +0300</pubDate>
-        <description><![CDATA[Cerebras Systems и NVIDIA, являющиеся конкурентами на рынке ИИ, объявили о заключении соглашения о многолетнем стратегическом партнёрстве, которое позволит объединить вычислительные платформы NVIDIA и ПО для инференса Dynamo с царь-ускорителями Cerebras WSE, чтобы ускорить работу ИИ-агентов за счёт разделения процессов инференса (disaggregated inference). <br />#nvidia #cerebras #hardware #инференс #ии #gb300<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>ИИ научился жульничать, но не у всех это получается одинаково: модели OpenAI и Anthropic оказались честнее конкурентов</title>
-        <link>https://3dnews.ru/1152072/ii-nauchilsya-gulnichat-no-ne-u-vseh-eto-poluchaetsya-odinakovo-modeli-openai-i-anthropic-okazalis-chestnee-konkurentov</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152072/ii-nauchilsya-gulnichat-no-ne-u-vseh-eto-poluchaetsya-odinakovo-modeli-openai-i-anthropic-okazalis-chestnee-konkurentov</guid>
-        <pubDate>Wed, 02 Dec 2026 12:24:00 +0300</pubDate>
-        <description><![CDATA[Новейшие модели искусственного от OpenAI и Anthropic при управлении ИИ-агентами значительно реже пытаются &laquo;схитрить&raquo; по сравнению с системами других разработчиков. К такому выводу пришли специалисты стартапа Gray Swan, который занимается вопросами безопасности ИИ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Siemens, NVIDIA и Stulz разработали типовой проект интегрированного 100-МВт ИИ ЦОД для гиперскейлеров</title>
-        <link>https://servernews.ru/1152067/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152067/</guid>
-        <pubDate>Wed, 02 Dec 2026 12:06:00 +0300</pubDate>
-        <description><![CDATA[Siemens объединила усилия с NVIDIA и предлагающей системы охлаждения компанией Stulz для разработки нового типового проекта интегрированного модульного ЦОД мощностью 100 МВт, сообщает Datacenter Dynamics. Он предназначен для гиперскейлеров и объединяет системы электроснабжения, автоматизации, терморегулирования и вычислительную инфраструктуру, позволяя масштабировать проекты на несколько площадок и ускорять время вывода объектов на рынок. <br />#hardware #nvidia #siemens #ии #цод #модульный #электропитание #охлаждение<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Минцифры РФ заверило, что не будет без разбора блокировать сайты по новому правилу трёх часов</title>
-        <link>https://3dnews.ru/1152071/mintsifri-rf-zaverilo-chto-ne-budet-bez-razbora-blokirovat-sayti-po-novomu-pravilu-tryoh-chasov</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152071/mintsifri-rf-zaverilo-chto-ne-budet-bez-razbora-blokirovat-sayti-po-novomu-pravilu-tryoh-chasov</guid>
-        <pubDate>Wed, 02 Dec 2026 12:04:00 +0300</pubDate>
-        <description><![CDATA[Минцифры не собирается вводить механизм автоматических блокировок сайтов в течение трёх часов, заверили в ведомстве. Подобная мера действительно предусматривается новыми нормами, но применяться она будет точечно и исключительно по запросам соответствующих органов.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>NVIDIA представила платформу Vera RTX PRO Server на архитектуре MGX</title>
-        <link>https://servernews.ru/1152063/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152063/</guid>
-        <pubDate>Wed, 02 Dec 2026 11:39:05 +0300</pubDate>
-        <description><![CDATA[NVIDIA анонсировала аппаратную платформу Vera RTX PRO Server на модульной архитектуре MGX для ИИ-агентов, аналитики больших данных, цифровых двойников и корпоративных ИИ-нагрузок. <br />#hardware #nvidia #vera #mgx #rtx #сервер #ии #gpu<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Минцифры подготовило правила отключения доменов по требованию РКН и силовых структур</title>
-        <link>https://xakep.ru/2026/12/02/runet-domains/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/02/runet-domains/</guid>
-        <pubDate>Wed, 02 Dec 2026 11:30:38 +0300</pubDate>
-        <description><![CDATA[Минцифры подготовило проект приказа, который регламентирует работу регистраторов доменных имен в зонах .ru, .рф и .su. В частности, ведомство предлагает считать, что регистратор бездействует, если тот в течение трех часов не примет меры для прекращения делегирования домена по требованию уполномоченных органов.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Подводное приключение Subnautica 2 получило масштабное обновление 2.0</title>
-        <link>https://mmo13.ru/news/post-37001</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-37001</guid>
-        <pubDate>Wed, 02 Dec 2026 11:25:50 +0300</pubDate>
-        <description><![CDATA[Для подводного симулятора выживания Subnautica 2, находящегося в раннем доступе, вышло первое большое контентное обновление 2.0 под названием Tar Trek.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Новый ИИ-чип в ЦОД каждые 14 секунд: AWS развернёт в ближайшие два года ещё 2 млн ускорителей NVIDIA</title>
-        <link>https://servernews.ru/1152062/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152062/</guid>
-        <pubDate>Wed, 02 Dec 2026 11:23:00 +0300</pubDate>
-        <description><![CDATA[AWS намеревается развернуть ещё 2 млн ИИ-ускорителей NVIDIA на своих платформах в следующие два года. По словам её главы Мэтта Гармана (Matt Garman), компания предполагает увеличить свой серверный парк в связи с ростом спроса на вычисления, сообщает Datacenter Dynamics. <br />#hardware #aws #amazon #nvidia #ии<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>В Diablo IV стартовал 16-й сезон с хорадримскими предметами и гибкой настройкой эндгейма</title>
-        <link>https://mmo13.ru/news/post-37000</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-37000</guid>
-        <pubDate>Wed, 02 Dec 2026 11:02:35 +0300</pubDate>
-        <description><![CDATA[В изометрическом экшене Diablo IV начался 16-й сезон под названием Season of Tyrael's Gambit. Сюжет обновления продолжает противостояние с культом смерти Улло Сар.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>Xbox нашла покупателя для студии разработчиков Dishonored, Prey и Marvel’s Blade — новая сделка может спасти Arkane Studios от закрытия</title>
         <link>https://3dnews.ru/1152070/xbox-nashla-pokupatelya-dlya-studii-razrabotchikov-dishonored-prey-i-marvels-blade-novaya-sdelka-moget-spasti-arkane-studios-ot-zakritiya</link>
         <guid isPermaLink="true">https://3dnews.ru/1152070/xbox-nashla-pokupatelya-dlya-studii-razrabotchikov-dishonored-prey-i-marvels-blade-novaya-sdelka-moget-spasti-arkane-studios-ot-zakritiya</guid>
@@ -449,130 +834,11 @@
         <description><![CDATA[Прославленный французский коллектив Arkane Studios (Deathloop, Prey, серия Dishonored) и его сюжетный боевик Marvel&rsquo;s Blade всё-таки обойдут кладбище Xbox стороной. По слухам, платформодержатель нашёл для студии покупателя.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Xbox нашла покупателя для студии разработчиков Dishonored, Prey и Marvel’s Blade — новая сделка может спасти Arkane Studios от закрытия</title>
-        <link>https://3dnews.ru/1152070/xbox-nashla-pokupatelya-dlya-studii-razrabotchikov-dishonored-prey-i-marvels-blade-novaya-sdelka-moget-spasti-arkane-studios-ot-zakritiya</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152070/xbox-nashla-pokupatelya-dlya-studii-razrabotchikov-dishonored-prey-i-marvels-blade-novaya-sdelka-moget-spasti-arkane-studios-ot-zakritiya</guid>
-        <pubDate>Wed, 02 Dec 2026 11:01:00 +0300</pubDate>
-        <description><![CDATA[Прославленный французский коллектив Arkane Studios (Deathloop, Prey, серия Dishonored) и его сюжетный боевик Marvel&rsquo;s Blade всё-таки обойдут кладбище Xbox стороной. По слухам, платформодержатель нашёл для студии покупателя.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>РТК-ЦОД получил сертификаты ФСТЭК на два модуля платформы Smart Control</title>
-        <link>https://servernews.ru/1152032/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152032/</guid>
-        <pubDate>Wed, 02 Dec 2026 11:00:00 +0300</pubDate>
-        <description><![CDATA[РТК-ЦОД, ИТ-сервис-провайдер полного цикла, получил сертификаты ФСТЭК России на два ключевых компонента собственной платформы Smart Control. Сертификацию прошли подсистема единого каталога пользователей &laquo;Smart Control. Домен&raquo; и подсистема управления идентификацией и доступом &laquo;Smart Control. IAM&raquo;. <br />#сети #ростелеком #цод #мониторинг #россия #фстэкроссии<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>NC опубликовала точное расписание альфы CINDER CITY, а также начала рассылку приглашений</title>
-        <link>https://mmo13.ru/news/post-36999</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36999</guid>
-        <pubDate>Wed, 02 Dec 2026 10:26:58 +0300</pubDate>
-        <description><![CDATA[NC и Big Fire Games объявили о начале выдачи доступа участникам декабрьского альфа-тестирования MMO-шутера CINDER CITY. Избранные пользователи уже начали получать доступ к плейтесту, а само тестирование пройдет с 4 по 6 декабря.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>AWS представила инстансы с Nitro v7</title>
-        <link>https://servernews.ru/1152061/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152061/</guid>
-        <pubDate>Wed, 02 Dec 2026 10:01:28 +0300</pubDate>
-        <description><![CDATA[Вместе с Trainium3SR компания Amazon также представила шесть новых инстансов на базе Graviton5, которые обеспечивают более выгодное соотношение цены и производительности для широкого спектра облачных задач. В экземплярах C9gn процессор Graviton5 сочетается с системой Nitro v7, обеспечивая пропускную способность сети до 600 Гбит/с &mdash; самый высокий показатель для задач общего назначения в облачной среде. Другие новые инстансы предлагают до 120 Тбайт локального хранилища или до 3 Тбайт оперативной памяти, что оптимально подходит для работы с хранилищами данных, базами данных, векторным поиском и проектированием микросхем. <br />#сети #aws #dpu #облако #16tbe #виртуализация #информационнаябезопасность<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>В раннем доступе вышла MMORPG Ashram Online от соло-разработчика</title>
-        <link>https://mmo13.ru/news/post-36998</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36998</guid>
-        <pubDate>Wed, 02 Dec 2026 09:53:32 +0300</pubDate>
-        <description><![CDATA[MMORPG Ashram Online от соло-разработчика llBooM и издателя Brainsoft Games вышла в раннем доступе на PC. Игру продается в сервисе Steam за 829 рублей, но в течение месяца оценить новинку можно бесплатно, приняв участие в плейтесте.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>GTA: San Andreas спустя 22 года после релиза стала доступна в браузере — работает «практически на любых устройствах без установки»</title>
         <link>https://3dnews.ru/1152065/gta-san-andreas-spustya-22-goda-posle-reliza-stala-dostupna-v-brauzere-rabotaet-prakticheski-na-lyubih-ustroystvah-bez-ustanovki</link>
         <guid isPermaLink="true">https://3dnews.ru/1152065/gta-san-andreas-spustya-22-goda-posle-reliza-stala-dostupna-v-brauzere-rabotaet-prakticheski-na-lyubih-ustroystvah-bez-ustanovki</guid>
         <pubDate>Wed, 02 Dec 2026 09:34:00 +0300</pubDate>
         <description><![CDATA[Спустя 22 года после оригинального релиза культовый криминальный экшен с открытым миром GTA: San Andreas от Rockstar Games стал доступен на новой целевой платформе. Правда, лишь в неофициальном формате.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>GTA: San Andreas спустя 22 года после релиза стала доступна в браузере — работает «практически на любых устройствах без установки»</title>
-        <link>https://3dnews.ru/1152065/gta-san-andreas-spustya-22-goda-posle-reliza-stala-dostupna-v-brauzere-rabotaet-prakticheski-na-lyubih-ustroystvah-bez-ustanovki</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152065/gta-san-andreas-spustya-22-goda-posle-reliza-stala-dostupna-v-brauzere-rabotaet-prakticheski-na-lyubih-ustroystvah-bez-ustanovki</guid>
-        <pubDate>Wed, 02 Dec 2026 09:34:00 +0300</pubDate>
-        <description><![CDATA[Спустя 22 года после оригинального релиза культовый криминальный экшен с открытым миром GTA: San Andreas от Rockstar Games стал доступен на новой целевой платформе. Правда, лишь в неофициальном формате.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Коллаборация с Honkai: Star Rail стартовала в Zenless Zone Zero с выходом патча 3.4</title>
-        <link>https://mmo13.ru/news/post-36997</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36997</guid>
-        <pubDate>Wed, 02 Dec 2026 09:23:48 +0300</pubDate>
-        <description><![CDATA[Разработчики из HoYoverse выпустили для аниме-экшена Zenless Zone Zero крупное обновление 3.4 под названием «За рассветом закат».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>SSD MemLLM от KAIST умеет «переваривать» данные для ИИ прямо внутри себя</title>
-        <link>https://servernews.ru/1152030/</link>
-        <guid isPermaLink="true">https://servernews.ru/1152030/</guid>
-        <pubDate>Wed, 02 Dec 2026 09:17:23 +0300</pubDate>
-        <description><![CDATA[Исследователи из Корейского передового института науки и технологий (KAIST) разработали MemLLM &mdash; архитектуру SSD, позволяющую выполнять вычисления, связанные с механизмом внимания ИИ, прямо на накопителе, сообщает StorageReview. Ноутбуки и периферийное оборудование смогут отвечать на запросы пользователей по конфиденциальным документам, не передавая гигабайты кешированной информации на GPU. <br />#hardware #kaist #ssd #ии #smartssd #инференс<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>ТОП 10 бесплатных игр 2027 года</title>
-        <link>https://mmo13.ru/news/post-36996</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36996</guid>
-        <pubDate>Wed, 02 Dec 2026 08:56:47 +0300</pubDate>
-        <description><![CDATA[В данной статье мы расскажем о топе 10 ожидаемых и потенциально лучших шутеров, которые выйдут в течении 2027 года<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Бывшие разработчики Blue Archive опровергли обвинения Nexon Games в саботаже игры</title>
-        <link>https://mmo13.ru/news/post-36995</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36995</guid>
-        <pubDate>Wed, 02 Dec 2026 08:30:53 +0300</pubDate>
-        <description><![CDATA[Студия Dynamis One выступила с ответом на обвинения Nexon Games, связанные с утечкой внутренних материалов MX Blade и их возможным использованием при разработке своей Project KV.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>AMD представила настольный Ryzen 7 8695G и ещё шесть моделей 8000-й серии на Zen 4</title>
-        <link>https://3dnews.ru/1152059</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152059</guid>
-        <pubDate>Wed, 02 Dec 2026 01:49:00 +0300</pubDate>
-        <description><![CDATA[Компания AMD расширила семейство настольных процессоров Ryzen 8000 для платформы AM5, добавив в ассортимент семь новых моделей. Все они базируются на той же архитектуре Zen 4 (семейство &laquo;Phoenix&raquo;), что и линейка Ryzen 8000G, представленная в начале 2024 года. Источник изображений: AMD<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>AMD представила настольный Ryzen 7 8695G и ещё шесть моделей 8000-й серии на Zen 4</title>
-        <link>https://3dnews.ru/1152059</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152059</guid>
-        <pubDate>Wed, 02 Dec 2026 01:49:00 +0300</pubDate>
-        <description><![CDATA[Компания AMD расширила семейство настольных процессоров Ryzen 8000 для платформы AM5, добавив в ассортимент семь новых моделей. Все они базируются на той же архитектуре Zen 4 (семейство &laquo;Phoenix&raquo;), что и линейка Ryzen 8000G, представленная в начале 2024 года. Источник изображений: AMD<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Hugging Face: открытые ИИ-модели почти догнали лучшие проприетарные в программировании, но провалились в науке</title>
-        <link>https://3dnews.ru/1152058</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152058</guid>
-        <pubDate>Wed, 02 Dec 2026 00:28:00 +0300</pubDate>
-        <description><![CDATA[Платформа Hugging Face опубликовала 30 ноября отчёт о состоянии сферы открытого ПО (State of Open Source) за осень 2026 года. Согласно этим данным, открытые модели вполне конкурентоспособны по сравнению с проприетарными аналогами, особенно в задачах, связанных с написанием кода. Сравнения показывают, что при решении некоторых задач программирования использование открытых моделей обходится дешевле, однако в области научных исследований разрыв в возможностях остаётся весьма значительным. Источник изображений: Hugging Face<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Hugging Face: открытые ИИ-модели почти догнали лучшие проприетарные в программировании, но провалились в науке</title>
-        <link>https://3dnews.ru/1152058/hugging-face-otkritie-iimodeli-pochti-dognali-luchshie-proprietarnie-v-programmirovanii-no-provalilis-v-nauke</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152058/hugging-face-otkritie-iimodeli-pochti-dognali-luchshie-proprietarnie-v-programmirovanii-no-provalilis-v-nauke</guid>
-        <pubDate>Wed, 02 Dec 2026 00:28:00 +0300</pubDate>
-        <description><![CDATA[Платформа Hugging Face опубликовала 30 ноября отчёт о состоянии сферы открытого ПО (State of Open Source) за осень 2026 года. Согласно этим данным, открытые модели вполне конкурентоспособны по сравнению с проприетарными аналогами, особенно в задачах, связанных с написанием кода. Сравнения показывают, что при решении некоторых задач программирования использование открытых моделей обходится дешевле, однако в области научных исследований разрыв в возможностях остаётся весьма значительным.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Hugging Face: открытые ИИ-модели почти догнали лучшие проприетарные в программировании, но провалились в науке</title>
-        <link>https://3dnews.ru/1152058</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152058</guid>
-        <pubDate>Wed, 02 Dec 2026 00:28:00 +0300</pubDate>
-        <description><![CDATA[Платформа Hugging Face опубликовала 30 ноября отчёт о состоянии сферы открытого ПО (State of Open Source) за осень 2026 года. Согласно этим данным, открытые модели вполне конкурентоспособны по сравнению с проприетарными аналогами, особенно в задачах, связанных с написанием кода. Сравнения показывают, что при решении некоторых задач программирования использование открытых моделей обходится дешевле, однако в области научных исследований разрыв в возможностях остаётся весьма значительным. Источник изображений: Hugging Face<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>В России стартовали биржевые торги криптовалютой, но USDT остался без покупателей — виноват «казус» в налогообложении</title>
-        <link>https://3dnews.ru/1152057/v-rossii-startovali-birgevie-torgi-kriptovalyutoy-no-usdt-ostalsya-bez-pokupateley-vinovat-kazus-v-nalogooblogenii</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152057/v-rossii-startovali-birgevie-torgi-kriptovalyutoy-no-usdt-ostalsya-bez-pokupateley-vinovat-kazus-v-nalogooblogenii</guid>
-        <pubDate>Wed, 02 Dec 2026 00:18:00 +0300</pubDate>
-        <description><![CDATA[1 декабря 2026 года Мосбиржа и СПБ Биржа запустили первые в России торги в криптовалюте. На первом этапе стали доступны операции с биткоином (BTC), Ethereum (ETH) и стейблкоином USDT, торгуемые за российские рубли. Операции состоялись со всеми цифровыми валютами кроме USDT, интерес к которой отсутствовал по причине налогового казуса &mdash; со стейблкоина забыли своевременно убрать НДС в 22 %.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Энтузиаст превратил Counter-Strike 1.6 в чертёж — легендарный шутер Valve воссоздали в AutoCAD</title>
-        <link>https://3dnews.ru/1152045</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152045</guid>
-        <pubDate>Tue, 01 Dec 2026 21:58:00 +0300</pubDate>
-        <description><![CDATA[Независимый разработчик под псевдонимом mihonder (настоящее имя Михаил Б.) нашёл необычное применение для программы AutoCAD от Autodesk, и с проектированием или черчением оно никак не связано.   Источник изображения: Valve<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>Энтузиаст превратил Counter-Strike 1.6 в чертёж — легендарный шутер Valve воссоздали в AutoCAD</title>
@@ -582,48 +848,6 @@
         <description><![CDATA[Независимый разработчик под псевдонимом mihonder (настоящее имя Михаил Б.) нашёл необычное применение для программы AutoCAD от Autodesk, и с проектированием или черчением оно никак не связано.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>Энтузиаст превратил Counter-Strike 1.6 в чертёж — легендарный шутер Valve воссоздали в AutoCAD</title>
-        <link>https://3dnews.ru/1152045</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152045</guid>
-        <pubDate>Tue, 01 Dec 2026 21:58:00 +0300</pubDate>
-        <description><![CDATA[Независимый разработчик под псевдонимом mihonder (настоящее имя Михаил Б.) нашёл необычное применение для программы AutoCAD от Autodesk, и с проектированием или черчением оно никак не связано.   Источник изображения: Valve<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Ни чернил, ни подсветки, ни батарейки — австралийцы придумали конкурента E Ink</title>
-        <link>https://3dnews.ru/1152044</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152044</guid>
-        <pubDate>Tue, 01 Dec 2026 21:13:00 +0300</pubDate>
-        <description><![CDATA[Электронные &laquo;чернила&raquo; или &laquo;бумажные&raquo; дисплеи стали популярным продутом усилиями компании E Ink и в особенной рекламе не нуждаются. При этом двадцать лет назад на эту руль претендовали с десяток технологий, и до конца было неясно, кто из них завоюет сердца покупателей. А что дальше? Учёные из Австралии предлагают нечто новое и необычное &mdash; &laquo;бумажные&raquo; дисплеи без электронных &laquo;чернил&raquo;. Источник изображений: RMIT<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Ни чернил, ни подсветки, ни батарейки — австралийцы придумали конкурента E Ink</title>
-        <link>https://3dnews.ru/1152044</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152044</guid>
-        <pubDate>Tue, 01 Dec 2026 21:13:00 +0300</pubDate>
-        <description><![CDATA[Электронные &laquo;чернила&raquo; или &laquo;бумажные&raquo; дисплеи стали популярным продутом усилиями компании E Ink и в особенной рекламе не нуждаются. При этом двадцать лет назад на эту руль претендовали с десяток технологий, и до конца было неясно, кто из них завоюет сердца покупателей. А что дальше? Учёные из Австралии предлагают нечто новое и необычное &mdash; &laquo;бумажные&raquo; дисплеи без электронных &laquo;чернил&raquo;. Источник изображений: RMIT<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Анонсирован соулслайк с переключением между двумя героинями ASTERCORD</title>
-        <link>https://mmo13.ru/news/post-36994</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36994</guid>
-        <pubDate>Tue, 01 Dec 2026 20:46:48 +0300</pubDate>
-        <description><![CDATA[На выставке INDIE Live Expo японская компания FURYU CORPORATION представила одиночный соулслайк-экшен под названием ASTERCORD. Релиз игры запланирован на 2027 год на PC через сервис Steam, где уже открылась официальная страница проекта.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>У RuneScape произошла утечка данных. Пользователей просят сменить пароли</title>
-        <link>https://xakep.ru/2026/12/01/runescape/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/01/runescape/</guid>
-        <pubDate>Tue, 01 Dec 2026 20:30:27 +0300</pubDate>
-        <description><![CDATA[Представители британской компании Jagex, разработчика и издателя игр RuneScape и Old School RuneScape, сообщили о кибератаке. В результате взлома в руки злоумышленников могли попасть email-адреса игроков, хешированные пароли и информация о токенах аутентификации.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Увидимся в туннелях»: амбициозный постапокалиптический шутер Metro 2039 не опоздает к релизу</title>
-        <link>https://3dnews.ru/1152041</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152041</guid>
-        <pubDate>Tue, 01 Dec 2026 20:17:00 +0300</pubDate>
-        <description><![CDATA[Фанаты ждали продолжение постапокалиптических шутеров Metro от студии 4A Games с выхода Metro Exodus в 2019 году, и новейшая игра серии к релизу не опоздает. Metro 2039 достигла важного рубежа разработки.   Источник изображений: Deep Silver<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>«Увидимся в туннелях»: амбициозный постапокалиптический шутер Metro 2039 не опоздает к релизу</title>
         <link>https://3dnews.ru/1152041/uvidimsya-v-tunnelyah-ambitsiozniy-postapokalipticheskiy-shuter-metro-2039-ne-opozdaet-k-relizu</link>
         <guid isPermaLink="true">https://3dnews.ru/1152041/uvidimsya-v-tunnelyah-ambitsiozniy-postapokalipticheskiy-shuter-metro-2039-ne-opozdaet-k-relizu</guid>
@@ -631,221 +855,11 @@
         <description><![CDATA[Фанаты ждали продолжение постапокалиптических шутеров Metro от студии 4A Games с выхода Metro Exodus в 2019 году, и новейшая игра серии к релизу не опоздает. Metro 2039 достигла важного рубежа разработки.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
-        <title>«Увидимся в туннелях»: амбициозный постапокалиптический шутер Metro 2039 не опоздает к релизу</title>
-        <link>https://3dnews.ru/1152041</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152041</guid>
-        <pubDate>Tue, 01 Dec 2026 20:17:00 +0300</pubDate>
-        <description><![CDATA[Фанаты ждали продолжение постапокалиптических шутеров Metro от студии 4A Games с выхода Metro Exodus в 2019 году, и новейшая игра серии к релизу не опоздает. Metro 2039 достигла важного рубежа разработки.   Источник изображений: Deep Silver<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Nvidia представила Nemotron 4 — открытые LLM для корпоративных агентов и программирования, работающие в 5 раз быстрее</title>
-        <link>https://3dnews.ru/1152039</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152039</guid>
-        <pubDate>Tue, 01 Dec 2026 20:01:00 +0300</pubDate>
-        <description><![CDATA[Nvidia представила новое семейство открытых ИИ-моделей Nemotron 4 для корпоративных ИИ-агентов, программирования и автоматизации рабочих процессов. Первая модель серии, Nemotron 4 Super, должна выйти в начале 2027 года. По заявлению разработчика, ее пропускная способность в отдельных тестах окажется до пяти раз выше. Данные для обучения моделей предоставили партнеры, включая Mistral, Perplexity и Cognition, а дообучаться они будут клиентами на их собственных данных. Источник изображения: Nvidia<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Nvidia представила Nemotron 4 — открытые LLM для корпоративных агентов и программирования, работающие в 5 раз быстрее</title>
-        <link>https://3dnews.ru/1152039</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152039</guid>
-        <pubDate>Tue, 01 Dec 2026 20:01:00 +0300</pubDate>
-        <description><![CDATA[Nvidia представила новое семейство открытых ИИ-моделей Nemotron 4 для корпоративных ИИ-агентов, программирования и автоматизации рабочих процессов. Первая модель серии, Nemotron 4 Super, должна выйти в начале 2027 года. По заявлению разработчика, ее пропускная способность в отдельных тестах окажется до пяти раз выше. Данные для обучения моделей предоставили партнеры, включая Mistral, Perplexity и Cognition, а дообучаться они будут клиентами на их собственных данных. Источник изображения: Nvidia<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Вышло обновление «Путь в будущее» для Crossout, посвященное фракции «Дети Рассвета»</title>
-        <link>https://mmo13.ru/news/post-36993</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36993</guid>
-        <pubDate>Tue, 01 Dec 2026 19:50:18 +0300</pubDate>
-        <description><![CDATA[Компания Pixel Storm выпустила для многопользовательского экшена Crossout контентное обновление «Путь в будущее».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Я не считал её китайской шпионкой»: Хуанг оправдался в Конгрессе США за связь с экс-главой Megaspeed</title>
-        <link>https://3dnews.ru/1152040</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152040</guid>
-        <pubDate>Tue, 01 Dec 2026 19:47:00 +0300</pubDate>
-        <description><![CDATA[Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang), как и было объявлено ранее, выступил на закрытых слушаниях в Палате представителей Конгресса США. Он заверил законодателей, что не передавал конфиденциальную информацию о компании или каких-либо иных разработках Элис Хуан (Alice Huang), которую американские власти подозревают в связях с разведкой КНР. Источник изображения: Nvidia<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Я не считал её китайской шпионкой»: Хуанг оправдался в Конгрессе США за связь с экс-главой Megaspeed</title>
-        <link>https://3dnews.ru/1152040</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152040</guid>
-        <pubDate>Tue, 01 Dec 2026 19:47:00 +0300</pubDate>
-        <description><![CDATA[Генеральный директор Nvidia Дженсен Хуанг (Jensen Huang), как и было объявлено ранее, выступил на закрытых слушаниях в Палате представителей Конгресса США. Он заверил законодателей, что не передавал конфиденциальную информацию о компании или каких-либо иных разработках Элис Хуан (Alice Huang), которую американские власти подозревают в связях с разведкой КНР. Источник изображения: Nvidia<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Обновление Cataclysm для Toxic Commando добавило новые карты, испытания и зомби</title>
-        <link>https://mmo13.ru/news/post-36992</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36992</guid>
-        <pubDate>Tue, 01 Dec 2026 19:36:57 +0300</pubDate>
-        <description><![CDATA[Для кооперативного шутера от первого лица John Carpenter's Toxic Commando вышло бесплатное обновление Cataclysm. Вместе с ним режим Retrieval пополнился двумя картами — The Pit и Catch and Kill.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
         <title>Игроки нашли в титрах GTA VI новую надежду на L.A. Noire 2</title>
         <link>https://3dnews.ru/1152037/igroki-nashli-v-titrah-gta-vi-novuyu-nadegdu-na-la-noire-2</link>
         <guid isPermaLink="true">https://3dnews.ru/1152037/igroki-nashli-v-titrah-gta-vi-novuyu-nadegdu-na-la-noire-2</guid>
         <pubDate>Tue, 01 Dec 2026 19:28:00 +0300</pubDate>
         <description><![CDATA[С релиза детективного экшена L.A. Noire от Rockstar Games и уже закрытой Team Bondi прошло более 15 лет, а фанаты до сих пор не теряют надежды однажды увидеть сиквел. И титры GTA VI эту надежду лишь укрепили.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Стартовал второй сезон авиационного экшена Ace Combat 8: Wings of Theve</title>
-        <link>https://mmo13.ru/news/post-36991</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36991</guid>
-        <pubDate>Tue, 01 Dec 2026 19:21:58 +0300</pubDate>
-        <description><![CDATA[Bandai Namco Entertainment запустила второй сезон в авиационном экшене Ace Combat 8: Wings of Theve. Обновление пополнила ротацию сразу двумя кооперативными миссиями.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Легендарное подземелье и бесплатный костюм в честь первой годовщины MMORPG Blade &amp; Soul NEO</title>
-        <link>https://mmo13.ru/news/post-36990</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36990</guid>
-        <pubDate>Tue, 01 Dec 2026 19:02:17 +0300</pubDate>
-        <description><![CDATA[В русскоязычной версии MMORPG Blade & Soul NEO на платформе «Фогейм» стартовало празднование первой годовщины со дня релиза, состоявшегося 19 ноября 2025 года.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>В преддверии релиза Petit Planet авторы рассказали об особенностях разработки</title>
-        <link>https://mmo13.ru/news/post-36989</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36989</guid>
-        <pubDate>Tue, 01 Dec 2026 18:33:45 +0300</pubDate>
-        <description><![CDATA[Разработчики бесплатного симулятора жизни Petit Planet опубликовали документальный фильм о создании игры «К чему стремится сердце, туда ведут и звезды».<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Компания Anthropic откладывает обучение новой модели из соображений безопасности</title>
-        <link>https://xakep.ru/2026/12/01/ai-model-training/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/01/ai-model-training/</guid>
-        <pubDate>Tue, 01 Dec 2026 18:30:48 +0300</pubDate>
-        <description><![CDATA[Глава Anthropic Дарио Амодеи сообщил, что инженеры компании отложили предварительное обучение своей следующей флагманской ИИ-модели как минимум на шесть недель. По его словам, это решение не связано с какими-либо ИБ-инцидентами, но разработчики хотят повысить безопасность внутренней инфраструктуры и добиться лучшего соответствия поведения модели заданным целям и ограничениям (alignment).<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>MMORPG про приручение слаймов World of Slime выйдет в феврале 2027 года</title>
-        <link>https://mmo13.ru/news/post-36988</link>
-        <guid isPermaLink="true">https://mmo13.ru/news/post-36988</guid>
-        <pubDate>Tue, 01 Dec 2026 18:08:14 +0300</pubDate>
-        <description><![CDATA[Студия TEAM42 в рамках презентации INDIE Live Expo раскрыла окно релиза уютной MMORPG World of Slime. Игра выйдет в феврале 2027 года на PC (Steam) и мобильных устройствах под управлением iOS и Android. Заявлена поддержка субтитров на русском языке.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Хоррор OD будет настолько страшным, что Кодзима хотел снабдить игроков подгузниками</title>
-        <link>https://3dnews.ru/1152029/horror-od-budet-nastolko-strashnim-chto-kodzima-hotel-snabdit-igrokov-podguznikami</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152029/horror-od-budet-nastolko-strashnim-chto-kodzima-hotel-snabdit-igrokov-podguznikami</guid>
-        <pubDate>Tue, 01 Dec 2026 17:54:00 +0300</pubDate>
-        <description><![CDATA[Грядущий хоррор OD от возглавляемой Хидео Кодзимой (Hideo Kojima) японской студии Kojima Productions будет настолько страшным, что разработчик даже задумывался о включении в комплект с игрой особого вспомогательного средства.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Белый дом изучает возможность приобрести долю в Nvidia</title>
-        <link>https://3dnews.ru/1152028</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152028</guid>
-        <pubDate>Tue, 01 Dec 2026 17:44:00 +0300</pubDate>
-        <description><![CDATA[Президент США Дональд Трамп (Donald Trump) допустил, что правительство может получить долю в капитале производителя чипов Nvidia. Спустя чуть более года Белый дом произвёл аналогичную операцию в отношении Intel. Эту идею Трамп обсуждал в частном порядке, и прямого диалога с Nvidia пока не было. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Белый дом изучает возможность приобрести долю в Nvidia</title>
-        <link>https://3dnews.ru/1152028</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152028</guid>
-        <pubDate>Tue, 01 Dec 2026 17:44:00 +0300</pubDate>
-        <description><![CDATA[Президент США Дональд Трамп (Donald Trump) допустил, что правительство может получить долю в капитале производителя чипов Nvidia. Спустя чуть более года Белый дом произвёл аналогичную операцию в отношении Intel. Эту идею Трамп обсуждал в частном порядке, и прямого диалога с Nvidia пока не было. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>MEGANews. Cамые важные события в мире инфосека за ноябрь</title>
-        <link>https://xakep.ru/2026/12/01/meganews-332/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/01/meganews-332/</guid>
-        <pubDate>Tue, 01 Dec 2026 16:30:00 +0300</pubDate>
-        <description><![CDATA[В этом месяце: Flipper One установил рекорд на Kickstarter; исследователи обнаружили утечки промптов у провайдеров OpenRouter; в OpenSSH и musl нашли уязвимость *sshhole; северокорейские хакеры похитили у Binance активы на 6,34 миллиарда долларов; в Nginx исправили критические уязвимости NGINX2Root, а также другие важные и интересные события ноября.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Золотая жила для Samsung и SK hynix: выручка производителей DRAM превысила $192 млрд и это не предел</title>
-        <link>https://3dnews.ru/1152024</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152024</guid>
-        <pubDate>Tue, 01 Dec 2026 15:39:00 +0300</pubDate>
-        <description><![CDATA[Мировые производители оперативной памяти DRAM в третьем квартале 2026 года увеличили совокупную выручку на 24,5 % по сравнению с предыдущим периодом &mdash; показатель превысил $192,6 млрд. По данным аналитической компании TrendForce, главной причиной такого роста стало повышение контрактных цен после того, как североамериканские облачные провайдеры заключили долгосрочные соглашения и заказали дополнительные партии серверных модулей RDIMM. Источник изображения: ShiftDelete<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Золотая жила для Samsung и SK hynix: выручка производителей DRAM превысила $192 млрд и это не предел</title>
-        <link>https://3dnews.ru/1152024</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152024</guid>
-        <pubDate>Tue, 01 Dec 2026 15:39:00 +0300</pubDate>
-        <description><![CDATA[Мировые производители оперативной памяти DRAM в третьем квартале 2026 года увеличили совокупную выручку на 24,5 % по сравнению с предыдущим периодом &mdash; показатель превысил $192,6 млрд. По данным аналитической компании TrendForce, главной причиной такого роста стало повышение контрактных цен после того, как североамериканские облачные провайдеры заключили долгосрочные соглашения и заказали дополнительные партии серверных модулей RDIMM. Источник изображения: ShiftDelete<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Критические баги в Drupal уже используются для взлома сайтов</title>
-        <link>https://xakep.ru/2026/12/01/fail2install/</link>
-        <guid isPermaLink="true">https://xakep.ru/2026/12/01/fail2install/</guid>
-        <pubDate>Tue, 01 Dec 2026 15:30:41 +0300</pubDate>
-        <description><![CDATA[Разработчики Drupal предупредили об активной эксплуатации сразу двух критических уязвимостей в ядре CMS — CVE-2026-132165 (Fail2Install) и CVE-2026-136716. Обе проблемы связаны с работой установщика Drupal и позволяют злоумышленникам перехватить контроль над уязвимыми сайтами.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Цены на GPU улетели в космос: теперь Nvidia и SpaceX отправят туда суперкомпьютеры на Vera Rubin</title>
-        <link>https://3dnews.ru/1152023</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152023</guid>
-        <pubDate>Tue, 01 Dec 2026 14:51:00 +0300</pubDate>
-        <description><![CDATA[Nvidia совместно со SpaceX представила комплексную платформу ускоренных вычислений Nvidia Space Computing &mdash; она включает инфраструктуру искусственного интеллекта Nvidia Kyber Galaxy, ориентированную на функционирование в орбитальных центрах обработки данных. Платформа позволит перенести вычислительные мощности в космос и на месте обрабатывать собранные о Земле данные. Это поможет при реагировании на стихийные бедствия, мониторинге климата и проведении геопространственных исследований. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Цены на GPU улетели в космос: теперь Nvidia и SpaceX отправят туда суперкомпьютеры на Vera Rubin</title>
-        <link>https://3dnews.ru/1152023</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152023</guid>
-        <pubDate>Tue, 01 Dec 2026 14:51:00 +0300</pubDate>
-        <description><![CDATA[Nvidia совместно со SpaceX представила комплексную платформу ускоренных вычислений Nvidia Space Computing &mdash; она включает инфраструктуру искусственного интеллекта Nvidia Kyber Galaxy, ориентированную на функционирование в орбитальных центрах обработки данных. Платформа позволит перенести вычислительные мощности в космос и на месте обрабатывать собранные о Земле данные. Это поможет при реагировании на стихийные бедствия, мониторинге климата и проведении геопространственных исследований. Источник изображения: nvidia.com<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Xenium L728 — кнопочный телефон с док-станцией</title>
-        <link>https://3dnews.ru/1151967</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151967</guid>
-        <pubDate>Tue, 01 Dec 2026 12:50:00 +0300</pubDate>
-        <description><![CDATA[<img align="left" hspace="10" src="https://cdn.3dnews.ru/assets/external/icons/2026/11/30/1151967.jpg" border="0" height="85" width="120" />Кнопочный телефон с крупными клавишами, поддержкой 4G VoLTE и зарядкой без проводов — Xenium L728 рассчитан на тех, кому нужен простой и надёжный аппарат для повседневных звонков, который всегда будет в нужном месте<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Xenium L728 — кнопочный телефон с док-станцией</title>
-        <link>https://3dnews.ru/1151967</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151967</guid>
-        <pubDate>Tue, 01 Dec 2026 12:50:00 +0300</pubDate>
-        <description><![CDATA[<img align="left" hspace="10" src="https://cdn.3dnews.ru/assets/external/icons/2026/11/30/1151967.jpg" border="0" height="85" width="120" />Кнопочный телефон с крупными клавишами, поддержкой 4G VoLTE и зарядкой без проводов — Xenium L728 рассчитан на тех, кому нужен простой и надёжный аппарат для повседневных звонков, который всегда будет в нужном месте<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Фанатский ремейк Oblivion опять задерживается: амбициозный мод Skyblivion на движке Skyrim не выйдет в 2026 году, но есть и хорошая новость</title>
-        <link>https://3dnews.ru/1152019/fanatskiy-remeyk-oblivion-opyat-zadergivaetsya-ambitsiozniy-mod-skyblivion-na-dvigke-skyrim-ne-viydet-v-2026-godu-no-est-i-horoshaya-novost</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152019/fanatskiy-remeyk-oblivion-opyat-zadergivaetsya-ambitsiozniy-mod-skyblivion-na-dvigke-skyrim-ne-viydet-v-2026-godu-no-est-i-horoshaya-novost</guid>
-        <pubDate>Tue, 01 Dec 2026 12:37:00 +0300</pubDate>
-        <description><![CDATA[Моддеры из команды TESRenewal вновь отложили выход Skyblivion &mdash; неофициального ремейка разработанной Bethesda Game Studios культовой ролевой игры The Elder Scrolls IV: Oblivion на движке The Elder Scrolls V: Skyrim.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«Наконец-то мы получили Dawn of War 3»: стратегия Warhammer 40,000: Dawn of War 4 стартовала в Steam с «очень положительными» отзывами</title>
-        <link>https://3dnews.ru/1152011/nakonetsto-mi-poluchili-dawn-of-war-3-strategiya-warhammer-40000-dawn-of-war-4-startovala-v-steam-s-ochen-pologitelnimi-otzivami</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152011/nakonetsto-mi-poluchili-dawn-of-war-3-strategiya-warhammer-40000-dawn-of-war-4-startovala-v-steam-s-ochen-pologitelnimi-otzivami</guid>
-        <pubDate>Tue, 01 Dec 2026 09:13:00 +0300</pubDate>
-        <description><![CDATA[Вслед за критиками оценить амбициозную стратегию во вселенной мрачного будущего Warhammer 40,000: Dawn of War 4 от издателя Deep Silver и разработчиков из немецкой студии King Art Games смогли и пользователи Steam.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Valve отменила следующий фестиваль демоверсий «Играм быть» в Steam — предыдущий оказался парадом ИИ-мусора</title>
-        <link>https://3dnews.ru/1152007/valve-otmenila-sleduyushchiy-festival-demoversiy-igram-bit-v-steam-predidushchiy-okazalsya-paradom-iimusora</link>
-        <guid isPermaLink="true">https://3dnews.ru/1152007/valve-otmenila-sleduyushchiy-festival-demoversiy-igram-bit-v-steam-predidushchiy-okazalsya-paradom-iimusora</guid>
-        <pubDate>Tue, 01 Dec 2026 08:44:00 +0300</pubDate>
-        <description><![CDATA[Прошедший в Steam октябрьский фестиваль демоверсий &laquo;Играм быть&raquo; (Steam Next Fest) оказался настоящим парадом ИИ-мусора, и, похоже, в компании Valve не намерены допускать повторения случившегося.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Календарь релизов — 30 ноября – 6 декабря: WH40K: Dawn of War IV, Rayman Legends Retold и Hunger</title>
-        <link>https://3dnews.ru/1151996/kalendar-relizov-30-noyabrya-6-dekabrya-wh40k-dawn-of-war-iv-rayman-legends-retold-i-hunger</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151996/kalendar-relizov-30-noyabrya-6-dekabrya-wh40k-dawn-of-war-iv-rayman-legends-retold-i-hunger</guid>
-        <pubDate>Mon, 30 Nov 2026 23:00:00 +0300</pubDate>
-        <description><![CDATA[На этой неделе &mdash; возвращение Hela: of Mice &amp; Magic, новый сезон Diablo IV и сразу несколько крупных релизов. Среди них Warhammer 40,000: Dawn of War IV, Dragon Quest Monsters: The Withered World, Rayman Legends Retold и Aeterna Lucis. Также в календаре &mdash; Thief: The Dark Project Remastered и необычная кооперативная игра A Game About Digging A Hole Together.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Лучшая RTS со времён StarCraft 2: критики вынесли вердикт Warhammer 40,000: Dawn of War 4</title>
-        <link>https://3dnews.ru/1151986/luchshaya-rts-so-vremyon-starcraft-2-kritiki-vinesli-verdikt-warhammer-40000-dawn-of-war-4</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151986/luchshaya-rts-so-vremyon-starcraft-2-kritiki-vinesli-verdikt-warhammer-40000-dawn-of-war-4</guid>
-        <pubDate>Mon, 30 Nov 2026 21:52:00 +0300</pubDate>
-        <description><![CDATA[Амбициозная стратегия во вселенной мрачного будущего Warhammer 40,000: Dawn of War 4 от издательства Deep Silver и разработчиков из немецкой студии King Art Games удостоилась первых оценок западных критиков.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>«О Иннос, это идеальный новогодний подарок»: версия 2.0 культового мода «Хроники Миртаны: Архолос» для «Готики 2» наконец получила дату выхода</title>
-        <link>https://3dnews.ru/1151981/o-innos-eto-idealniy-novogodniy-podarok-versiya-20-kultovogo-moda-hroniki-mirtani-arholos-dlya-gotiki-2-nakonets-poluchila-datu-vihoda</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151981/o-innos-eto-idealniy-novogodniy-podarok-versiya-20-kultovogo-moda-hroniki-mirtani-arholos-dlya-gotiki-2-nakonets-poluchila-datu-vihoda</guid>
-        <pubDate>Mon, 30 Nov 2026 20:09:00 +0300</pubDate>
-        <description><![CDATA[Расширенное издание глобальной модификации &laquo;Хроники Миртаны: Архолос&raquo; (The Chronicles of Myrtana: Archolos) для культовой ролевой игры &laquo;Готика 2&raquo; (Gothic 2) спустя несколько лет тизеров обрело точную дату релиза.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Новый патч для GTA VI положил конец погодному беспределу и закрыл лазейку с видом от первого лица — подробности 01.003.000</title>
-        <link>https://3dnews.ru/1151976/noviy-patch-dlya-gta-vi-pologil-konets-pogodnomu-bespredelu-i-zakril-lazeyku-s-vidom-ot-pervogo-litsa-podrobnosti-01003000</link>
-        <guid isPermaLink="true">https://3dnews.ru/1151976/noviy-patch-dlya-gta-vi-pologil-konets-pogodnomu-bespredelu-i-zakril-lazeyku-s-vidom-ot-pervogo-litsa-podrobnosti-01003000</guid>
-        <pubDate>Mon, 30 Nov 2026 19:09:00 +0300</pubDate>
-        <description><![CDATA[Долгожданный криминальный боевик с открытым миром GTA VI от Rockstar Games (принадлежит Take-Two Interactive) предлагает прогрессивную систему динамической погоды, однако оценить её в полной мере пользователи до сих пор не могли.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
     <item>
         <title>КПД 27% и стабильная работа после 1400 часов: перовскитные батареи стали долговечнее</title>
@@ -1182,20 +1196,6 @@
         <guid isPermaLink="true">https://freesteam.ru/2026/10/09/razdacha-fireside-feelings-dlya-steam/</guid>
         <pubDate>Fri, 09 Oct 2026 20:29:05 +0300</pubDate>
         <description><![CDATA[Страница раздачи: https://store.steampowered.com/app/2990600/Fireside_Feelings Для активации зайдите на страницу программы и нажмите &#171;Играть/Установить&#187;. Программа навсегда останется в вашей библиотеке<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Раздача Pony Island для Steam</title>
-        <link>https://freesteam.ru/2026/10/08/razdacha-pony-island-dlya-steam/</link>
-        <guid isPermaLink="true">https://freesteam.ru/2026/10/08/razdacha-pony-island-dlya-steam/</guid>
-        <pubDate>Thu, 08 Oct 2026 22:07:02 +0300</pubDate>
-        <description><![CDATA[Страница раздачи: https://store.steampowered.com/app/405640/Pony_Island Для активации зайдите на страницу программы и нажмите &#171;Играть/Установить&#187;. Программа навсегда останется в вашей библиотеке<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
-    </item>
-    <item>
-        <title>Раздача TerraScape для EpicGames</title>
-        <link>https://freesteam.ru/2026/10/08/razdacha-terrascape-dlya-epicgames/</link>
-        <guid isPermaLink="true">https://freesteam.ru/2026/10/08/razdacha-terrascape-dlya-epicgames/</guid>
-        <pubDate>Thu, 08 Oct 2026 19:40:40 +0300</pubDate>
-        <description><![CDATA[Страница раздачи: https://store.epicgames.com/p/terrascape-2b12b1 Входим под своим аккаунтом и жмем “Бесплатно”. Появится окно с заказом, сумма к которого должна составить 0$. Если все верно, жмём ОФОРМИТЬ ЗАКАЗ.<p><strong>Подпишись https://vk.ru/mebru | https://max.ru/channel_mebru | https://t.me/rssmeb</strong></p>]]></description>
     </item>
 </channel>
 </rss>
